@@ -1,6 +1,13 @@
 window.LWF_DATA = {
- "updated": "2026-11-28T12:37:16.654Z",
+ "updated": "2026-11-28T18:36:59.079Z",
  "videos": [
+  {
+   "id": "Y4lyfvS72oc",
+   "title": "Learn Animal Names & Sounds | Learning Video for Toddlers & Kids | 16 Minutes",
+   "duration": "15:55",
+   "views": 0,
+   "published": "2026-11-28T14:36:59.079Z"
+  },
   {
    "id": "ZCr43ps4CJY",
    "title": "Circle, Square, Triangle & More | Learning Video for Toddlers & Kids | 16 Minutes",
@@ -26,7 +33,7 @@ window.LWF_DATA = {
    "id": "D7bjvibGS5Q",
    "title": "Alphabet Learning with Quiz | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:51",
-   "views": 46,
+   "views": 48,
    "published": "2026-11-17T14:49:42.867Z"
   },
   {
@@ -306,7 +313,7 @@ window.LWF_DATA = {
    "id": "XUBXskjDM5Y",
    "title": "Learn Number 5 for Kids 😲 | Counting & Writing Number 5 | Fun Learning Video 🎶",
    "duration": "0:32",
-   "views": 20,
+   "views": 21,
    "published": "2026-04-27T12:40:44.355Z"
   },
   {
@@ -930,27 +937,27 @@ window.LWF_DATA = {
   {
    "id": "1D6zYyY8jxY",
    "title": "Easy Bird Names for Nursery & Preschool",
-   "views": 530
+   "views": 533
   },
   {
    "id": "73BUh52a03c",
    "title": "Learn 10 Games Names in 20 Seconds! 🎯",
-   "views": 525
+   "views": 527
   },
   {
    "id": "ZXgw5x9cVIM",
    "title": "Learn 10 Kitchen Tools in 20 Seconds! 🍽️",
-   "views": 354
+   "views": 356
   },
   {
    "id": "zo1q-Uwo82U",
    "title": "10 Flower Names for Kids 🌼 #ShortsKids Learn Flower Names Fast 🌷",
-   "views": 407
+   "views": 408
   },
   {
    "id": "-1axwog-abc",
    "title": "Learn 10 Transport Names in 20 Seconds! 🚀",
-   "views": 434
+   "views": 436
   },
   {
    "id": "fw1R5pvmCUo",
@@ -970,7 +977,7 @@ window.LWF_DATA = {
   {
    "id": "hPXNze8y4zk",
    "title": "1 to 10 Number Counting | Preschool Learning #shorts",
-   "views": 685
+   "views": 684
   },
   {
    "id": "_trHKogRgcs",
@@ -1010,7 +1017,7 @@ window.LWF_DATA = {
   {
    "id": "m-WBSgAS28o",
    "title": "One to Ten Words in 20 Seconds! 🚀Learn Number Words 1–10 Easy for Kids 🌈",
-   "views": 437
+   "views": 435
   },
   {
    "id": "fmjKHiwxaHI",
@@ -1020,12 +1027,12 @@ window.LWF_DATA = {
   {
    "id": "P7cvi30GW_g",
    "title": "Best Counting Trick for Nursery Kids 😍",
-   "views": 643
+   "views": 644
   },
   {
    "id": "-T8pDI68vG4",
    "title": "Table of 2 in 15 Seconds! 🤩",
-   "views": 624
+   "views": 625
   },
   {
    "id": "YNM35H9iEYM",
@@ -1225,7 +1232,7 @@ window.LWF_DATA = {
   {
    "id": "t4gFKW8lCK0",
    "title": "Table of 3 FAST 😲 | Learn 3 Times Table Easy 🔥 #shorts",
-   "views": 383
+   "views": 384
   },
   {
    "id": "b2oHPd5qYhU",
@@ -1300,7 +1307,7 @@ window.LWF_DATA = {
   {
    "id": "BGPJTByx3Jo",
    "title": "Table of 7 FAST 😲 | Learn 7 Times Table in 15 Sec 🔥 #shorts",
-   "views": 272
+   "views": 273
   },
   {
    "id": "J0_UliuOrGs",
@@ -1460,12 +1467,12 @@ window.LWF_DATA = {
   {
    "id": "-M8FC6AIPSs",
    "title": "Table of 5 in 15 Seconds 😲 | Learn 5 Times Table Fast 🔥 #shorts",
-   "views": 337
+   "views": 336
   },
   {
    "id": "Jn9Up2z-_sI",
    "title": "✨1 to 10 FAST 😲 | Learn Counting in 20 Seconds 🔥 #shorts",
-   "views": 588
+   "views": 585
   },
   {
    "id": "eq9IuS3ygWo",
@@ -1580,7 +1587,7 @@ window.LWF_DATA = {
   {
    "id": "545NbUFt-7g",
    "title": "A for Apple 🍎 B for Ball ⚽ | Kids ABC Song",
-   "views": 4200
+   "views": 4300
   },
   {
    "id": "Mjm3lu8yhQM",
@@ -1625,7 +1632,7 @@ window.LWF_DATA = {
   {
    "id": "QIcSa5cxFvQ",
    "title": "What's the BEST Way to Teach Kids Y and Z with FUN Videos?",
-   "views": 10000
+   "views": 9900
   },
   {
    "id": "QYGXh_xZIqM",
@@ -1710,7 +1717,7 @@ window.LWF_DATA = {
   {
    "id": "fT8k9m43Svo",
    "title": "🚀 Learning the Letter U to Z | Fun ABC Phonics Song for Kids | Preschool & Kindergarten Education",
-   "views": 77000
+   "views": 76000
   },
   {
    "id": "63ETm9eetX0",
