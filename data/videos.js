@@ -1,5 +1,5 @@
 window.LWF_DATA = {
- "updated": "2026-11-29T12:37:31.567Z",
+ "updated": "2026-11-29T18:36:27.945Z",
  "videos": [
   {
    "id": "Y4lyfvS72oc",
@@ -621,7 +621,7 @@ window.LWF_DATA = {
    "id": "CkTkAPNkVdQ",
    "title": "A to Z Countries ABC Phonics Song for Toddlers & Kids 🌎",
    "duration": "1:09",
-   "views": 906,
+   "views": 905,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
@@ -712,7 +712,7 @@ window.LWF_DATA = {
    "id": "5ITpFQOohp8",
    "title": "Learning the Letter U to Z Is Actually Really Fun for Kids 🎶🧠",
    "duration": "1:34",
-   "views": 634,
+   "views": 635,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
@@ -937,42 +937,42 @@ window.LWF_DATA = {
   {
    "id": "1D6zYyY8jxY",
    "title": "Easy Bird Names for Nursery & Preschool",
-   "views": 535
+   "views": 534
   },
   {
    "id": "73BUh52a03c",
    "title": "Learn 10 Games Names in 20 Seconds! 🎯",
-   "views": 528
+   "views": 527
   },
   {
    "id": "ZXgw5x9cVIM",
    "title": "Learn 10 Kitchen Tools in 20 Seconds! 🍽️",
-   "views": 356
+   "views": 358
   },
   {
    "id": "zo1q-Uwo82U",
    "title": "10 Flower Names for Kids 🌼 #ShortsKids Learn Flower Names Fast 🌷",
-   "views": 408
+   "views": 410
   },
   {
    "id": "-1axwog-abc",
    "title": "Learn 10 Transport Names in 20 Seconds! 🚀",
-   "views": 436
+   "views": 438
   },
   {
    "id": "fw1R5pvmCUo",
    "title": "Easy Vegetable Names for Nursery & Preschool",
-   "views": 289
+   "views": 291
   },
   {
    "id": "AdyD2JSRDE8",
    "title": "Animal Names for Kids | Fun Learning 🦒10 Animals Challenge for Kids 🐵",
-   "views": 275
+   "views": 276
   },
   {
    "id": "6ixyH-0sTgI",
    "title": "10 Fruits Name for Kids 🌈 #Shorts",
-   "views": 234
+   "views": 236
   },
   {
    "id": "hPXNze8y4zk",
@@ -982,7 +982,7 @@ window.LWF_DATA = {
   {
    "id": "_trHKogRgcs",
    "title": "91 to 100 Counting Made Easy | Nursery & Kindergarten Learning",
-   "views": 177
+   "views": 178
   },
   {
    "id": "g1zKZ-NZffA",
@@ -1012,7 +1012,7 @@ window.LWF_DATA = {
   {
    "id": "6eBar-7udkg",
    "title": "Learn 1 to 10 Counting in 20 Seconds! 🚀",
-   "views": 420
+   "views": 422
   },
   {
    "id": "m-WBSgAS28o",
@@ -1032,7 +1032,7 @@ window.LWF_DATA = {
   {
    "id": "-T8pDI68vG4",
    "title": "Table of 2 in 15 Seconds! 🤩",
-   "views": 625
+   "views": 624
   },
   {
    "id": "YNM35H9iEYM",
@@ -1587,7 +1587,7 @@ window.LWF_DATA = {
   {
    "id": "545NbUFt-7g",
    "title": "A for Apple 🍎 B for Ball ⚽ | Kids ABC Song",
-   "views": 4300
+   "views": 4200
   },
   {
    "id": "Mjm3lu8yhQM",
