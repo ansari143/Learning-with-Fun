@@ -1,5 +1,5 @@
 window.LWF_DATA = {
- "updated": "2026-11-28T18:36:59.079Z",
+ "updated": "2026-11-29T00:51:45.785Z",
  "videos": [
   {
    "id": "Y4lyfvS72oc",
@@ -621,7 +621,7 @@ window.LWF_DATA = {
    "id": "CkTkAPNkVdQ",
    "title": "A to Z Countries ABC Phonics Song for Toddlers & Kids 🌎",
    "duration": "1:09",
-   "views": 905,
+   "views": 906,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
@@ -937,12 +937,12 @@ window.LWF_DATA = {
   {
    "id": "1D6zYyY8jxY",
    "title": "Easy Bird Names for Nursery & Preschool",
-   "views": 533
+   "views": 535
   },
   {
    "id": "73BUh52a03c",
    "title": "Learn 10 Games Names in 20 Seconds! 🎯",
-   "views": 527
+   "views": 528
   },
   {
    "id": "ZXgw5x9cVIM",
@@ -1232,7 +1232,7 @@ window.LWF_DATA = {
   {
    "id": "t4gFKW8lCK0",
    "title": "Table of 3 FAST 😲 | Learn 3 Times Table Easy 🔥 #shorts",
-   "views": 384
+   "views": 385
   },
   {
    "id": "b2oHPd5qYhU",
