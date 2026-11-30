@@ -1,6 +1,13 @@
 window.LWF_DATA = {
- "updated": "2026-11-30T06:54:37.671Z",
+ "updated": "2026-11-30T12:41:17.529Z",
  "videos": [
+  {
+   "id": "G3TMJsImirg",
+   "title": "Learn Monday to Sunday | Learning Video for Toddlers & Kids | 16 Minutes",
+   "duration": "15:38",
+   "views": 0,
+   "published": "2026-11-30T11:41:17.529Z"
+  },
   {
    "id": "Y4lyfvS72oc",
    "title": "Learn Animal Names & Sounds | Learning Video for Toddlers & Kids | 16 Minutes",
@@ -265,7 +272,7 @@ window.LWF_DATA = {
    "title": "Table of 7 in 1 Minute 😲 | Learn 7 Times Table Fast & Easy 🔥 | Kids Learning",
    "duration": "0:41",
    "views": 11,
-   "published": "2026-05-22T02:10:11.899Z"
+   "published": "2026-05-04T12:41:17.529Z"
   },
   {
    "id": "wNJyq9rhEL0",
@@ -355,7 +362,7 @@ window.LWF_DATA = {
    "id": "9ir8tv5m6FI",
    "title": "Learn Table of 3 Easy Way 😲 | 3 Times Table for Kids | Simple Trick & Fun Learning 🎶",
    "duration": "1:12",
-   "views": 27,
+   "views": 28,
    "published": "2026-04-22T02:10:11.899Z"
   },
   {
@@ -538,7 +545,7 @@ window.LWF_DATA = {
    "title": "ABC Animals A to Z 🐶🦁 | Learn Alphabet with Animals | Learning with Fun",
    "duration": "1:56",
    "views": 37,
-   "published": "2026-01-22T02:10:11.899Z"
+   "published": "2026-01-04T12:41:17.529Z"
   },
   {
    "id": "PMsl7CDL-Io",
@@ -712,7 +719,7 @@ window.LWF_DATA = {
    "id": "5ITpFQOohp8",
    "title": "Learning the Letter U to Z Is Actually Really Fun for Kids 🎶🧠",
    "duration": "1:34",
-   "views": 635,
+   "views": 636,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
@@ -1027,7 +1034,7 @@ window.LWF_DATA = {
   {
    "id": "P7cvi30GW_g",
    "title": "Best Counting Trick for Nursery Kids 😍",
-   "views": 644
+   "views": 645
   },
   {
    "id": "-T8pDI68vG4",
