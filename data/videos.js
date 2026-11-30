@@ -1,11 +1,11 @@
 window.LWF_DATA = {
- "updated": "2026-11-30T00:53:37.733Z",
+ "updated": "2026-11-30T06:54:37.671Z",
  "videos": [
   {
    "id": "Y4lyfvS72oc",
    "title": "Learn Animal Names & Sounds | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:55",
-   "views": 0,
+   "views": 1,
    "published": "2026-11-28T14:36:59.079Z"
   },
   {
@@ -26,7 +26,7 @@ window.LWF_DATA = {
    "id": "zwyrgcATbBA",
    "title": "Learn to Count with Fun Objects | Learning Video for Toddlers & Kids | 15 Minutes",
    "duration": "15:15",
-   "views": 13,
+   "views": 14,
    "published": "2026-11-20T14:36:00.074Z"
   },
   {
@@ -1412,7 +1412,7 @@ window.LWF_DATA = {
   {
    "id": "gVE9yHcMyf8",
    "title": "Table of 3 in 20 Seconds 😲 | Learn 3 Times Table Fast 🔥 #shorts",
-   "views": 264
+   "views": 265
   },
   {
    "id": "3o_mTcQDUGs",
@@ -1702,7 +1702,7 @@ window.LWF_DATA = {
   {
    "id": "ZrSlJr-2QIM",
    "title": "Learn ABC with Countries Around the World! 🗺️ Fun Alphabet Song #abcsong #kidseducation",
-   "views": 241000
+   "views": 242000
   },
   {
    "id": "tsuWQIDk1cQ",
@@ -1717,7 +1717,7 @@ window.LWF_DATA = {
   {
    "id": "fT8k9m43Svo",
    "title": "🚀 Learning the Letter U to Z | Fun ABC Phonics Song for Kids | Preschool & Kindergarten Education",
-   "views": 76000
+   "views": 77000
   },
   {
    "id": "63ETm9eetX0",
