@@ -1,5 +1,5 @@
 window.LWF_DATA = {
- "updated": "2026-11-29T18:36:27.945Z",
+ "updated": "2026-11-30T00:53:37.733Z",
  "videos": [
   {
    "id": "Y4lyfvS72oc",
@@ -977,7 +977,7 @@ window.LWF_DATA = {
   {
    "id": "hPXNze8y4zk",
    "title": "1 to 10 Number Counting | Preschool Learning #shorts",
-   "views": 684
+   "views": 685
   },
   {
    "id": "_trHKogRgcs",
@@ -992,7 +992,7 @@ window.LWF_DATA = {
   {
    "id": "ejWG8GlKERc",
    "title": "(Topic) for Kids | Learning wiEasy Counting 81 to 90 for Preschool Kids",
-   "views": 219
+   "views": 220
   },
   {
    "id": "dh4gqwqBBiE",
@@ -1007,7 +1007,7 @@ window.LWF_DATA = {
   {
    "id": "DnotY1uaMkk",
    "title": "11 to 20 Counting Made Easy 🌈 #shorts",
-   "views": 263
+   "views": 264
   },
   {
    "id": "6eBar-7udkg",
@@ -1142,7 +1142,7 @@ window.LWF_DATA = {
   {
    "id": "HLuWDOWYecQ",
    "title": "3 Table Fast Challenge 😱 Can You Do It?",
-   "views": 403
+   "views": 404
   },
   {
    "id": "ZKty-0wNE0c",
@@ -1232,7 +1232,7 @@ window.LWF_DATA = {
   {
    "id": "t4gFKW8lCK0",
    "title": "Table of 3 FAST 😲 | Learn 3 Times Table Easy 🔥 #shorts",
-   "views": 385
+   "views": 386
   },
   {
    "id": "b2oHPd5qYhU",
@@ -1252,7 +1252,7 @@ window.LWF_DATA = {
   {
    "id": "-Dc008xTFw4",
    "title": "Tables 1 to 10 in Minutes 😲 | Learn Multiplication FAST for Kids 🔥 #shorts",
-   "views": 387
+   "views": 388
   },
   {
    "id": "cf00ArUw41w",
@@ -1472,7 +1472,7 @@ window.LWF_DATA = {
   {
    "id": "Jn9Up2z-_sI",
    "title": "✨1 to 10 FAST 😲 | Learn Counting in 20 Seconds 🔥 #shorts",
-   "views": 585
+   "views": 586
   },
   {
    "id": "eq9IuS3ygWo",
