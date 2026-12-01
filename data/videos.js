@@ -1,5 +1,5 @@
 window.LWF_DATA = {
- "updated": "2026-11-30T18:38:59.653Z",
+ "updated": "2026-12-01T01:07:39.168Z",
  "videos": [
   {
    "id": "G3TMJsImirg",
@@ -33,7 +33,7 @@ window.LWF_DATA = {
    "id": "zwyrgcATbBA",
    "title": "Learn to Count with Fun Objects | Learning Video for Toddlers & Kids | 15 Minutes",
    "duration": "15:15",
-   "views": 14,
+   "views": 13,
    "published": "2026-11-20T14:36:00.074Z"
   },
   {
@@ -138,7 +138,7 @@ window.LWF_DATA = {
    "id": "ly2vAHzH1D4",
    "title": "Learn Table of 7 FAST 😲 | 7 Times Table Easy Trick for Kids 🔥 (New Method)",
    "duration": "0:36",
-   "views": 20,
+   "views": 21,
    "published": "2026-06-23T18:36:56.673Z"
   },
   {
@@ -944,12 +944,12 @@ window.LWF_DATA = {
   {
    "id": "1D6zYyY8jxY",
    "title": "Easy Bird Names for Nursery & Preschool",
-   "views": 541
+   "views": 545
   },
   {
    "id": "73BUh52a03c",
    "title": "Learn 10 Games Names in 20 Seconds! 🎯",
-   "views": 527
+   "views": 528
   },
   {
    "id": "ZXgw5x9cVIM",
@@ -1019,7 +1019,7 @@ window.LWF_DATA = {
   {
    "id": "6eBar-7udkg",
    "title": "Learn 1 to 10 Counting in 20 Seconds! 🚀",
-   "views": 423
+   "views": 424
   },
   {
    "id": "m-WBSgAS28o",
@@ -1044,7 +1044,7 @@ window.LWF_DATA = {
   {
    "id": "YNM35H9iEYM",
    "title": "ABC Made Easy for Kids 🌈 | Learn Fast!",
-   "views": 871
+   "views": 873
   },
   {
    "id": "cD3eYzHSVaY",
@@ -1414,12 +1414,12 @@ window.LWF_DATA = {
   {
    "id": "sJhWBG5xkPY",
    "title": "Learn Table of 4 FAST 😲 | 4 Times Table Trick in 15 Sec 🔥 #shorts",
-   "views": 436
+   "views": 438
   },
   {
    "id": "gVE9yHcMyf8",
    "title": "Table of 3 in 20 Seconds 😲 | Learn 3 Times Table Fast 🔥 #shorts",
-   "views": 265
+   "views": 264
   },
   {
    "id": "3o_mTcQDUGs",
@@ -1724,7 +1724,7 @@ window.LWF_DATA = {
   {
    "id": "fT8k9m43Svo",
    "title": "🚀 Learning the Letter U to Z | Fun ABC Phonics Song for Kids | Preschool & Kindergarten Education",
-   "views": 77000
+   "views": 76000
   },
   {
    "id": "63ETm9eetX0",
