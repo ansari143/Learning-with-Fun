@@ -1,11 +1,11 @@
 window.LWF_DATA = {
- "updated": "2026-12-01T01:07:39.168Z",
+ "updated": "2026-12-02T03:24:07.861Z",
  "videos": [
   {
    "id": "G3TMJsImirg",
    "title": "Learn Monday to Sunday | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:38",
-   "views": 1,
+   "views": 2,
    "published": "2026-11-30T11:38:59.653Z"
   },
   {
@@ -68,7 +68,7 @@ window.LWF_DATA = {
    "id": "IQIs7sZrOwQ",
    "title": "Months of the Year for Kids 📅 Easy Learning",
    "duration": "0:36",
-   "views": 30,
+   "views": 31,
    "published": "2026-08-19T23:29:51.042Z"
   },
   {
@@ -89,7 +89,7 @@ window.LWF_DATA = {
    "id": "vzinkxWOV5g",
    "title": "Table of 4 Easy Trick 😲 | Learn 4 Times Table Fast for Kids 🔥 (Step-by-Step Method)",
    "duration": "1:03",
-   "views": 33,
+   "views": 34,
    "published": "2026-07-28T12:40:54.982Z"
   },
   {
@@ -265,7 +265,7 @@ window.LWF_DATA = {
    "title": "Table of 6 in 1 Minute 😲 | Learn 6 Times Table Fast & Easy 🔥 | Kids Learning",
    "duration": "0:44",
    "views": 18,
-   "published": "2026-05-22T02:10:11.899Z"
+   "published": "2026-05-06T03:24:07.861Z"
   },
   {
    "id": "8zzn_i-KZiU",
@@ -495,7 +495,7 @@ window.LWF_DATA = {
    "id": "fAbGsg_a1H0",
    "title": "ABC Phonics Food Song 🍎🍕 | Learn A to Z with Fun Foods  | Learning with Fun 🌈✨",
    "duration": "1:27",
-   "views": 91,
+   "views": 92,
    "published": "2026-02-21T02:10:11.899Z"
   },
   {
@@ -503,7 +503,7 @@ window.LWF_DATA = {
    "title": "Counting 1 to 10 for Kids 🔢 | Learn Numbers Fast (Repeat 3 Times) | Learning with Fun 🌈✨",
    "duration": "1:55",
    "views": 118,
-   "published": "2026-02-21T02:10:11.899Z"
+   "published": "2026-02-05T03:24:07.861Z"
   },
   {
    "id": "p1CC1QosPoM",
@@ -719,7 +719,7 @@ window.LWF_DATA = {
    "id": "5ITpFQOohp8",
    "title": "Learning the Letter U to Z Is Actually Really Fun for Kids 🎶🧠",
    "duration": "1:34",
-   "views": 636,
+   "views": 637,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
@@ -944,12 +944,12 @@ window.LWF_DATA = {
   {
    "id": "1D6zYyY8jxY",
    "title": "Easy Bird Names for Nursery & Preschool",
-   "views": 545
+   "views": 547
   },
   {
    "id": "73BUh52a03c",
    "title": "Learn 10 Games Names in 20 Seconds! 🎯",
-   "views": 528
+   "views": 529
   },
   {
    "id": "ZXgw5x9cVIM",
@@ -1024,7 +1024,7 @@ window.LWF_DATA = {
   {
    "id": "m-WBSgAS28o",
    "title": "One to Ten Words in 20 Seconds! 🚀Learn Number Words 1–10 Easy for Kids 🌈",
-   "views": 435
+   "views": 437
   },
   {
    "id": "fmjKHiwxaHI",
@@ -1044,7 +1044,7 @@ window.LWF_DATA = {
   {
    "id": "YNM35H9iEYM",
    "title": "ABC Made Easy for Kids 🌈 | Learn Fast!",
-   "views": 873
+   "views": 875
   },
   {
    "id": "cD3eYzHSVaY",
@@ -1174,7 +1174,7 @@ window.LWF_DATA = {
   {
    "id": "tOKGuO5j_2w",
    "title": "2 Times Table in One Minute 🚀 Fun Learning Trick",
-   "views": 301
+   "views": 303
   },
   {
    "id": "u8vwHdBQTac",
@@ -1544,7 +1544,7 @@ window.LWF_DATA = {
   {
    "id": "bOGx80N8Ag0",
    "title": "Duck Says Quack 🦆 | Animal Sound Song for Kids",
-   "views": 1800
+   "views": 1900
   },
   {
    "id": "NFNZxf8IdJ8",
@@ -1639,7 +1639,7 @@ window.LWF_DATA = {
   {
    "id": "QIcSa5cxFvQ",
    "title": "What's the BEST Way to Teach Kids Y and Z with FUN Videos?",
-   "views": 9900
+   "views": 10000
   },
   {
    "id": "QYGXh_xZIqM",
@@ -1724,7 +1724,7 @@ window.LWF_DATA = {
   {
    "id": "fT8k9m43Svo",
    "title": "🚀 Learning the Letter U to Z | Fun ABC Phonics Song for Kids | Preschool & Kindergarten Education",
-   "views": 76000
+   "views": 77000
   },
   {
    "id": "63ETm9eetX0",
