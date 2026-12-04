@@ -1,5 +1,5 @@
 window.LWF_DATA = {
- "updated": "2026-12-04T08:06:49.398Z",
+ "updated": "2026-12-04T21:07:44.956Z",
  "videos": [
   {
    "id": "NLhxo-tHNCs",
@@ -27,14 +27,14 @@ window.LWF_DATA = {
    "title": "Circle, Square, Triangle & More | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:39",
    "views": 3,
-   "published": "2026-11-25T21:36:53.838Z"
+   "published": "2026-11-25T21:07:44.956Z"
   },
   {
    "id": "lU_z1w0u3j0",
    "title": "Learn Colors for Toddlers | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:49",
    "views": 4,
-   "published": "2026-11-23T21:36:31.102Z"
+   "published": "2026-11-23T21:07:44.956Z"
   },
   {
    "id": "zwyrgcATbBA",
@@ -47,7 +47,7 @@ window.LWF_DATA = {
    "id": "D7bjvibGS5Q",
    "title": "Alphabet Learning with Quiz | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:51",
-   "views": 62,
+   "views": 67,
    "published": "2026-11-17T14:49:42.867Z"
   },
   {
@@ -251,7 +251,7 @@ window.LWF_DATA = {
    "title": "Learn Days of the Week in 30 Seconds 😲 | Sunday to Saturday for Kids 🔥 | Fun Learning",
    "duration": "0:27",
    "views": 21,
-   "published": "2026-05-21T23:29:51.042Z"
+   "published": "2026-05-08T21:07:44.956Z"
   },
   {
    "id": "sT-7FgqZ4n0",
@@ -460,7 +460,7 @@ window.LWF_DATA = {
    "id": "3zUOXCRre0E",
    "title": "Learn Table of 3 in 3 Minutes 😲 | 3 Times Table for Kids | Fun & Easy Trick 🔥",
    "duration": "1:40",
-   "views": 25,
+   "views": 27,
    "published": "2026-04-22T02:10:11.899Z"
   },
   {
@@ -726,7 +726,7 @@ window.LWF_DATA = {
    "id": "5ITpFQOohp8",
    "title": "Learning the Letter U to Z Is Actually Really Fun for Kids 🎶🧠",
    "duration": "1:34",
-   "views": 637,
+   "views": 638,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
@@ -894,7 +894,7 @@ window.LWF_DATA = {
    "id": "MD6gX4w5ER4",
    "title": "Learning Colors - Colorful Song for Kids",
    "duration": "1:39",
-   "views": 245,
+   "views": 247,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
@@ -951,12 +951,12 @@ window.LWF_DATA = {
   {
    "id": "1D6zYyY8jxY",
    "title": "Easy Bird Names for Nursery & Preschool",
-   "views": 550
+   "views": 551
   },
   {
    "id": "73BUh52a03c",
    "title": "Learn 10 Games Names in 20 Seconds! 🎯",
-   "views": 531
+   "views": 533
   },
   {
    "id": "ZXgw5x9cVIM",
@@ -966,7 +966,7 @@ window.LWF_DATA = {
   {
    "id": "zo1q-Uwo82U",
    "title": "10 Flower Names for Kids 🌼 #ShortsKids Learn Flower Names Fast 🌷",
-   "views": 411
+   "views": 412
   },
   {
    "id": "-1axwog-abc",
@@ -991,7 +991,7 @@ window.LWF_DATA = {
   {
    "id": "hPXNze8y4zk",
    "title": "1 to 10 Number Counting | Preschool Learning #shorts",
-   "views": 689
+   "views": 690
   },
   {
    "id": "_trHKogRgcs",
@@ -1006,17 +1006,17 @@ window.LWF_DATA = {
   {
    "id": "ejWG8GlKERc",
    "title": "(Topic) for Kids | Learning wiEasy Counting 81 to 90 for Preschool Kids",
-   "views": 220
+   "views": 219
   },
   {
    "id": "dh4gqwqBBiE",
    "title": "Easy Counting 31 to 40 for Preschool Kids",
-   "views": 257
+   "views": 256
   },
   {
    "id": "6ujXmbwtdoo",
    "title": "Easy Counting 21 to 30 for Preschool Kids",
-   "views": 230
+   "views": 229
   },
   {
    "id": "DnotY1uaMkk",
@@ -1026,12 +1026,12 @@ window.LWF_DATA = {
   {
    "id": "6eBar-7udkg",
    "title": "Learn 1 to 10 Counting in 20 Seconds! 🚀",
-   "views": 425
+   "views": 426
   },
   {
    "id": "m-WBSgAS28o",
    "title": "One to Ten Words in 20 Seconds! 🚀Learn Number Words 1–10 Easy for Kids 🌈",
-   "views": 440
+   "views": 441
   },
   {
    "id": "fmjKHiwxaHI",
@@ -1046,12 +1046,12 @@ window.LWF_DATA = {
   {
    "id": "-T8pDI68vG4",
    "title": "Table of 2 in 15 Seconds! 🤩",
-   "views": 625
+   "views": 629
   },
   {
    "id": "YNM35H9iEYM",
    "title": "ABC Made Easy for Kids 🌈 | Learn Fast!",
-   "views": 879
+   "views": 882
   },
   {
    "id": "cD3eYzHSVaY",
@@ -1061,7 +1061,7 @@ window.LWF_DATA = {
   {
    "id": "XzQW4FMHiNU",
    "title": "A to Z Alphabet Song for Kids 🎵 Learn Fast!",
-   "views": 827
+   "views": 828
   },
   {
    "id": "Dr3UWgO42ZM",
@@ -1101,7 +1101,7 @@ window.LWF_DATA = {
   {
    "id": "dZNN3pRMaF0",
    "title": "Table of 7 FAST 😲 | Learn 7 Times Table Easy 🔥 #shorts",
-   "views": 500
+   "views": 501
   },
   {
    "id": "czqY52SZHCs",
@@ -1156,7 +1156,7 @@ window.LWF_DATA = {
   {
    "id": "HLuWDOWYecQ",
    "title": "3 Table Fast Challenge 😱 Can You Do It?",
-   "views": 404
+   "views": 405
   },
   {
    "id": "ZKty-0wNE0c",
@@ -1731,7 +1731,7 @@ window.LWF_DATA = {
   {
    "id": "fT8k9m43Svo",
    "title": "🚀 Learning the Letter U to Z | Fun ABC Phonics Song for Kids | Preschool & Kindergarten Education",
-   "views": 77000
+   "views": 76000
   },
   {
    "id": "63ETm9eetX0",
