@@ -1,5 +1,5 @@
 window.LWF_DATA = {
- "updated": "2026-12-03T08:05:36.679Z",
+ "updated": "2026-12-04T08:06:49.398Z",
  "videos": [
   {
    "id": "NLhxo-tHNCs",
@@ -258,7 +258,7 @@ window.LWF_DATA = {
    "title": "Days of the Week for Kids 😲 | Learn Sunday to Saturday Easy & Fast 🔥 | Fun Learning",
    "duration": "0:21",
    "views": 11,
-   "published": "2026-05-22T02:10:11.899Z"
+   "published": "2026-05-08T08:06:49.398Z"
   },
   {
    "id": "lD1-4pwLkwI",
@@ -502,14 +502,14 @@ window.LWF_DATA = {
    "id": "fAbGsg_a1H0",
    "title": "ABC Phonics Food Song 🍎🍕 | Learn A to Z with Fun Foods  | Learning with Fun 🌈✨",
    "duration": "1:27",
-   "views": 93,
+   "views": 92,
    "published": "2026-02-06T08:05:36.679Z"
   },
   {
    "id": "DQC_Ymtt51E",
    "title": "Counting 1 to 10 for Kids 🔢 | Learn Numbers Fast (Repeat 3 Times) | Learning with Fun 🌈✨",
    "duration": "1:55",
-   "views": 118,
+   "views": 119,
    "published": "2026-02-05T03:24:07.861Z"
   },
   {
@@ -656,7 +656,7 @@ window.LWF_DATA = {
    "id": "umAKneflHRI",
    "title": "The Wheels on the Bus 🚍 | Nursery Rhyme for Toddlers, Preschool & Kindergarten Kids",
    "duration": "1:45",
-   "views": 729,
+   "views": 728,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
@@ -894,7 +894,7 @@ window.LWF_DATA = {
    "id": "MD6gX4w5ER4",
    "title": "Learning Colors - Colorful Song for Kids",
    "duration": "1:39",
-   "views": 244,
+   "views": 245,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
@@ -951,12 +951,12 @@ window.LWF_DATA = {
   {
    "id": "1D6zYyY8jxY",
    "title": "Easy Bird Names for Nursery & Preschool",
-   "views": 549
+   "views": 550
   },
   {
    "id": "73BUh52a03c",
    "title": "Learn 10 Games Names in 20 Seconds! 🎯",
-   "views": 530
+   "views": 531
   },
   {
    "id": "ZXgw5x9cVIM",
@@ -971,12 +971,12 @@ window.LWF_DATA = {
   {
    "id": "-1axwog-abc",
    "title": "Learn 10 Transport Names in 20 Seconds! 🚀",
-   "views": 440
+   "views": 438
   },
   {
    "id": "fw1R5pvmCUo",
    "title": "Easy Vegetable Names for Nursery & Preschool",
-   "views": 292
+   "views": 291
   },
   {
    "id": "AdyD2JSRDE8",
@@ -1001,7 +1001,7 @@ window.LWF_DATA = {
   {
    "id": "g1zKZ-NZffA",
    "title": "Best Counting Video for Kids | 41–50",
-   "views": 200
+   "views": 199
   },
   {
    "id": "ejWG8GlKERc",
@@ -1011,12 +1011,12 @@ window.LWF_DATA = {
   {
    "id": "dh4gqwqBBiE",
    "title": "Easy Counting 31 to 40 for Preschool Kids",
-   "views": 256
+   "views": 257
   },
   {
    "id": "6ujXmbwtdoo",
    "title": "Easy Counting 21 to 30 for Preschool Kids",
-   "views": 229
+   "views": 230
   },
   {
    "id": "DnotY1uaMkk",
@@ -1046,7 +1046,7 @@ window.LWF_DATA = {
   {
    "id": "-T8pDI68vG4",
    "title": "Table of 2 in 15 Seconds! 🤩",
-   "views": 624
+   "views": 625
   },
   {
    "id": "YNM35H9iEYM",
@@ -1066,7 +1066,7 @@ window.LWF_DATA = {
   {
    "id": "Dr3UWgO42ZM",
    "title": "🌈✨ABC Challenge! Can You Say A to Z?",
-   "views": 882
+   "views": 884
   },
   {
    "id": "3XuL38zFzZ0",
@@ -1471,7 +1471,7 @@ window.LWF_DATA = {
   {
    "id": "dMUf5IV6aFo",
    "title": "Table of 4 in 20 Seconds 😲 | Learn 4 Times Table Fast 🔥 #shorts",
-   "views": 245
+   "views": 244
   },
   {
    "id": "OUzgIV7bJDI",
@@ -1481,17 +1481,17 @@ window.LWF_DATA = {
   {
    "id": "-M8FC6AIPSs",
    "title": "Table of 5 in 15 Seconds 😲 | Learn 5 Times Table Fast 🔥 #shorts",
-   "views": 338
+   "views": 337
   },
   {
    "id": "Jn9Up2z-_sI",
    "title": "✨1 to 10 FAST 😲 | Learn Counting in 20 Seconds 🔥 #shorts",
-   "views": 588
+   "views": 587
   },
   {
    "id": "eq9IuS3ygWo",
    "title": "Table of 3 in 30 Seconds 😲 | Learn 3 Times Table Fast 🔥 #shorts",
-   "views": 583
+   "views": 582
   },
   {
    "id": "khRW2KpRZpA",
@@ -1516,7 +1516,7 @@ window.LWF_DATA = {
   {
    "id": "4kEmHVN-sDg",
    "title": "Table of 2 in 15 Seconds | Learn Multiplication Fast for Kids",
-   "views": 2000
+   "views": 1900
   },
   {
    "id": "-s1Ldx-HMCc",
