@@ -1,5 +1,5 @@
 window.LWF_DATA = {
- "updated": "2026-12-04T21:07:44.956Z",
+ "updated": "2026-12-05T08:19:01.253Z",
  "videos": [
   {
    "id": "NLhxo-tHNCs",
@@ -951,12 +951,12 @@ window.LWF_DATA = {
   {
    "id": "1D6zYyY8jxY",
    "title": "Easy Bird Names for Nursery & Preschool",
-   "views": 551
+   "views": 556
   },
   {
    "id": "73BUh52a03c",
    "title": "Learn 10 Games Names in 20 Seconds! 🎯",
-   "views": 533
+   "views": 536
   },
   {
    "id": "ZXgw5x9cVIM",
@@ -966,17 +966,17 @@ window.LWF_DATA = {
   {
    "id": "zo1q-Uwo82U",
    "title": "10 Flower Names for Kids 🌼 #ShortsKids Learn Flower Names Fast 🌷",
-   "views": 412
+   "views": 413
   },
   {
    "id": "-1axwog-abc",
    "title": "Learn 10 Transport Names in 20 Seconds! 🚀",
-   "views": 438
+   "views": 439
   },
   {
    "id": "fw1R5pvmCUo",
    "title": "Easy Vegetable Names for Nursery & Preschool",
-   "views": 291
+   "views": 292
   },
   {
    "id": "AdyD2JSRDE8",
@@ -1021,17 +1021,17 @@ window.LWF_DATA = {
   {
    "id": "DnotY1uaMkk",
    "title": "11 to 20 Counting Made Easy 🌈 #shorts",
-   "views": 263
+   "views": 264
   },
   {
    "id": "6eBar-7udkg",
    "title": "Learn 1 to 10 Counting in 20 Seconds! 🚀",
-   "views": 426
+   "views": 427
   },
   {
    "id": "m-WBSgAS28o",
    "title": "One to Ten Words in 20 Seconds! 🚀Learn Number Words 1–10 Easy for Kids 🌈",
-   "views": 441
+   "views": 444
   },
   {
    "id": "fmjKHiwxaHI",
@@ -1041,42 +1041,42 @@ window.LWF_DATA = {
   {
    "id": "P7cvi30GW_g",
    "title": "Best Counting Trick for Nursery Kids 😍",
-   "views": 646
+   "views": 647
   },
   {
    "id": "-T8pDI68vG4",
    "title": "Table of 2 in 15 Seconds! 🤩",
-   "views": 629
+   "views": 630
   },
   {
    "id": "YNM35H9iEYM",
    "title": "ABC Made Easy for Kids 🌈 | Learn Fast!",
-   "views": 882
+   "views": 888
   },
   {
    "id": "cD3eYzHSVaY",
    "title": "ABC Challenge! Can You Say A to Z? 🤩",
-   "views": 808
+   "views": 809
   },
   {
    "id": "XzQW4FMHiNU",
    "title": "A to Z Alphabet Song for Kids 🎵 Learn Fast!",
-   "views": 828
+   "views": 829
   },
   {
    "id": "Dr3UWgO42ZM",
    "title": "🌈✨ABC Challenge! Can You Say A to Z?",
-   "views": 884
+   "views": 886
   },
   {
    "id": "3XuL38zFzZ0",
    "title": "Kids Learn ABC Easily 😍 Fun Learning #shorts",
-   "views": 595
+   "views": 597
   },
   {
    "id": "evwyJ4KLTsM",
    "title": "Learn Counting 1 to 10 FAST 🚀 Fun Kids Learning",
-   "views": 478
+   "views": 479
   },
   {
    "id": "CK0bSk68kEE",
@@ -1096,72 +1096,72 @@ window.LWF_DATA = {
   {
    "id": "xFtEi5I-32I",
    "title": "ABC Magic Trick 🤯 Learn A to Z Super Fast!",
-   "views": 750
+   "views": 752
   },
   {
    "id": "dZNN3pRMaF0",
    "title": "Table of 7 FAST 😲 | Learn 7 Times Table Easy 🔥 #shorts",
-   "views": 501
+   "views": 503
   },
   {
    "id": "czqY52SZHCs",
    "title": "ABC in One Minute 🚀 Trending Learning Trick",
-   "views": 744
+   "views": 747
   },
   {
    "id": "cShVmZDQa2U",
    "title": "Learn ABC FAST 🚀 Easy A to Z for Kids",
-   "views": 657
+   "views": 659
   },
   {
    "id": "EEtn2x_eTUA",
    "title": "Learn 2 Table Without Mistakes 🔥 Viral Shorts",
-   "views": 435
+   "views": 436
   },
   {
    "id": "xptg3-3l1LY",
    "title": "4 Times Table in One Minute 🚀 Fun Learning Trick",
-   "views": 376
+   "views": 377
   },
   {
    "id": "WeJyFZEFclE",
    "title": "6 Table Fast Challenge 😱 Can You Do It? Learn 6 Table Without Mistakes 🔥 Viral Shorts",
-   "views": 341
+   "views": 342
   },
   {
    "id": "9OBbgPwiBlI",
    "title": "5 Times Table in One Minute 🚀 Fun Learning Trick",
-   "views": 249
+   "views": 250
   },
   {
    "id": "ITujBX-jS7g",
    "title": "Most Viral Counting Video 😲🔥 Learn Fast!",
-   "views": 361
+   "views": 362
   },
   {
    "id": "o-JwAF2GdBk",
    "title": "2 Times Table in One Minute 🚀 Fun Learning Trick",
-   "views": 379
+   "views": 380
   },
   {
    "id": "QrIIYSabJGU",
    "title": "Table of 4 Made EASY ✅ Learn in Seconds!",
-   "views": 286
+   "views": 288
   },
   {
    "id": "THlQjbiIBog",
    "title": "2 Table Fast Challenge 😱 Can You Do It?",
-   "views": 311
+   "views": 313
   },
   {
    "id": "HLuWDOWYecQ",
    "title": "3 Table Fast Challenge 😱 Can You Do It?",
-   "views": 405
+   "views": 406
   },
   {
    "id": "ZKty-0wNE0c",
    "title": "2 Times Table Magic Trick 🤯 Learn Super Fast!",
-   "views": 405
+   "views": 407
   },
   {
    "id": "gJGys6h77os",
@@ -1181,12 +1181,12 @@ window.LWF_DATA = {
   {
    "id": "tOKGuO5j_2w",
    "title": "2 Times Table in One Minute 🚀 Fun Learning Trick",
-   "views": 303
+   "views": 304
   },
   {
    "id": "u8vwHdBQTac",
    "title": "Easy A to Z for Kids 👧🧒 Super Fast Learning ABC in One Minute 🚀 Fun Learning Trick",
-   "views": 374
+   "views": 375
   },
   {
    "id": "efkpjtoXa4s",
@@ -1206,7 +1206,7 @@ window.LWF_DATA = {
   {
    "id": "_yTd3_a-G_g",
    "title": "Kids Learn A to Z Easily 😍 #shorts",
-   "views": 342
+   "views": 343
   },
   {
    "id": "pwj3fqVRZrA",
@@ -1246,12 +1246,12 @@ window.LWF_DATA = {
   {
    "id": "t4gFKW8lCK0",
    "title": "Table of 3 FAST 😲 | Learn 3 Times Table Easy 🔥 #shorts",
-   "views": 386
+   "views": 387
   },
   {
    "id": "b2oHPd5qYhU",
    "title": "Table of 2 FAST 😲 | Learn 2 Times Table Easy 🔥 #shorts",
-   "views": 295
+   "views": 296
   },
   {
    "id": "wipWF6sX4rc",
@@ -1261,12 +1261,12 @@ window.LWF_DATA = {
   {
    "id": "sMtmhazIQuA",
    "title": "Table of 6 in 15 Seconds 😲 | Learn 6 Times Table FAST 🔥 #shorts",
-   "views": 300
+   "views": 302
   },
   {
    "id": "-Dc008xTFw4",
    "title": "Tables 1 to 10 in Minutes 😲 | Learn Multiplication FAST for Kids 🔥 #shorts",
-   "views": 388
+   "views": 389
   },
   {
    "id": "cf00ArUw41w",
@@ -1276,12 +1276,12 @@ window.LWF_DATA = {
   {
    "id": "doobEb5tNHI",
    "title": "Table of 2 in 10 Seconds 😲 | Learn 2 Times Table FAST 🔥 #shorts",
-   "views": 263
+   "views": 265
   },
   {
    "id": "ojaaYO-4chA",
    "title": "Table of 5 in 10 Seconds 😲 | Learn 5 Times Table FAST 🔥 #shorts",
-   "views": 222
+   "views": 223
   },
   {
    "id": "HZq6yuWkB50",
@@ -1296,17 +1296,17 @@ window.LWF_DATA = {
   {
    "id": "z7J_7vI7Ybw",
    "title": "Learn Table of 6 FAST 😲 | 6 Times Table Trick in 15 Sec 🔥 #shorts",
-   "views": 311
+   "views": 312
   },
   {
    "id": "7H2qeppD-9w",
    "title": "Learn Table of 3 FAST 😲 | 3 Times Table Trick in 15 Sec 🔥 #shorts",
-   "views": 278
+   "views": 279
   },
   {
    "id": "TmVCimDtSLU",
    "title": "Learn Table of 7 FAST 😲 | 7 Times Table Trick in 15 Sec 🔥 #shorts",
-   "views": 344
+   "views": 345
   },
   {
    "id": "r-OKRsbkO-s",
@@ -1316,22 +1316,22 @@ window.LWF_DATA = {
   {
    "id": "qDOIZsUK2hA",
    "title": "Table of 5 Trick in 15 Seconds 😲 | Fastest Way to Learn 5 Table 🔥 #shorts",
-   "views": 230
+   "views": 231
   },
   {
    "id": "BGPJTByx3Jo",
    "title": "Table of 7 FAST 😲 | Learn 7 Times Table in 15 Sec 🔥 #shorts",
-   "views": 273
+   "views": 274
   },
   {
    "id": "J0_UliuOrGs",
    "title": "Table of 2 FAST 😲 | Learn 2 Times Table in 10 Sec 🔥 #shorts",
-   "views": 355
+   "views": 356
   },
   {
    "id": "CYoty1sIBEw",
    "title": "Table of 3 FAST 😲 | Learn 3 Times Table in 15 Sec 🔥 #shorts",
-   "views": 343
+   "views": 344
   },
   {
    "id": "5UVbMFay_s0",
@@ -1341,7 +1341,7 @@ window.LWF_DATA = {
   {
    "id": "7DSOJR6za8U",
    "title": "Learn Table of 7 FAST 😲 | 7 Table Trick in 20 Seconds 🔥 #shorts",
-   "views": 240
+   "views": 241
   },
   {
    "id": "ULZc_PwpA14",
@@ -1356,12 +1356,12 @@ window.LWF_DATA = {
   {
    "id": "eD_V8yg-0gg",
    "title": "Learn Table of 6 FAST 😲 | 6 Table Trick in 15 Seconds 🔥 #shorts",
-   "views": 270
+   "views": 271
   },
   {
    "id": "SpM4J2rYzF8",
    "title": "Table of 6 Trick in 20 Seconds 😲 | Learn 6 Times Table Fast 🔥 #shorts",
-   "views": 276
+   "views": 277
   },
   {
    "id": "2pgfKFcFWuU",
@@ -1371,7 +1371,7 @@ window.LWF_DATA = {
   {
    "id": "K622jXhQFZ4",
    "title": "able of 7 in 15 Seconds 😲 | Learn 7 Times Table FAST 🔥 #shorts",
-   "views": 247
+   "views": 248
   },
   {
    "id": "djpqV9Ao4GY",
@@ -1396,7 +1396,7 @@ window.LWF_DATA = {
   {
    "id": "Izqmd_Mpixc",
    "title": "Table of 6 in 20 Seconds 😲 | Learn 6 Times Table Fast 🔥 #shorts",
-   "views": 362
+   "views": 363
   },
   {
    "id": "tBfRMjNOp4k",
@@ -1406,22 +1406,22 @@ window.LWF_DATA = {
   {
    "id": "U-X4M40aXpE",
    "title": "Table of 3 in 20 Seconds 😲 | Learn 3 Times Table Fast 🔥 #shorts",
-   "views": 449
+   "views": 450
   },
   {
    "id": "CkJaHGg1v5U",
    "title": "Table of 3 in 15 Seconds 😲 | Learn 3 Times Table FAST 🔥 #shorts",
-   "views": 593
+   "views": 594
   },
   {
    "id": "yft3ODsqFWQ",
    "title": "1 to 10 Counting 😲 | Learn Numbers for Kids Fast 🔥 #shorts",
-   "views": 465
+   "views": 466
   },
   {
    "id": "sJhWBG5xkPY",
    "title": "Learn Table of 4 FAST 😲 | 4 Times Table Trick in 15 Sec 🔥 #shorts",
-   "views": 438
+   "views": 441
   },
   {
    "id": "gVE9yHcMyf8",
@@ -1436,7 +1436,7 @@ window.LWF_DATA = {
   {
    "id": "EP6fVfg9KCo",
    "title": "Days of the Week in 20 Seconds 😲 | Sunday to Saturday Fast 🔥 #shorts",
-   "views": 331
+   "views": 332
   },
   {
    "id": "s9ljzTWxVyY",
@@ -1451,12 +1451,12 @@ window.LWF_DATA = {
   {
    "id": "5JSvFIKEN1M",
    "title": "Table of 2 in 15 Seconds 😲 | Learn 2 Times Table Fast 🔥 #shorts",
-   "views": 269
+   "views": 270
   },
   {
    "id": "9Qq2VAV88Xk",
    "title": "Table of 3 Easy Trick 😲 | Learn 3 Times Table Fast for Kids 🔥 (New Method)",
-   "views": 546
+   "views": 548
   },
   {
    "id": "YiKUxRL2NEo",
@@ -1476,12 +1476,12 @@ window.LWF_DATA = {
   {
    "id": "OUzgIV7bJDI",
    "title": "Table of 5 in 15 Seconds 😲 | Learn 5 Times Table Fast 🔥 #shorts",
-   "views": 263
+   "views": 264
   },
   {
    "id": "-M8FC6AIPSs",
    "title": "Table of 5 in 15 Seconds 😲 | Learn 5 Times Table Fast 🔥 #shorts",
-   "views": 337
+   "views": 338
   },
   {
    "id": "Jn9Up2z-_sI",
@@ -1731,7 +1731,7 @@ window.LWF_DATA = {
   {
    "id": "fT8k9m43Svo",
    "title": "🚀 Learning the Letter U to Z | Fun ABC Phonics Song for Kids | Preschool & Kindergarten Education",
-   "views": 76000
+   "views": 77000
   },
   {
    "id": "63ETm9eetX0",
