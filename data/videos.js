@@ -1,5 +1,5 @@
 window.LWF_DATA = {
- "updated": "2026-12-06T20:51:00.624Z",
+ "updated": "2026-12-07T08:50:21.129Z",
  "videos": [
   {
    "id": "ehbZEc9-NMc",
@@ -26,7 +26,7 @@ window.LWF_DATA = {
    "id": "Y4lyfvS72oc",
    "title": "Learn Animal Names & Sounds | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:55",
-   "views": 2,
+   "views": 3,
    "published": "2026-11-28T14:36:59.079Z"
   },
   {
@@ -152,7 +152,7 @@ window.LWF_DATA = {
    "id": "ly2vAHzH1D4",
    "title": "Learn Table of 7 FAST 😲 | 7 Times Table Easy Trick for Kids 🔥 (New Method)",
    "duration": "0:36",
-   "views": 21,
+   "views": 23,
    "published": "2026-06-23T18:36:56.673Z"
   },
   {
@@ -334,7 +334,7 @@ window.LWF_DATA = {
    "id": "XUBXskjDM5Y",
    "title": "Learn Number 5 for Kids 😲 | Counting & Writing Number 5 | Fun Learning Video 🎶",
    "duration": "0:32",
-   "views": 22,
+   "views": 23,
    "published": "2026-04-27T12:40:44.355Z"
   },
   {
@@ -538,7 +538,7 @@ window.LWF_DATA = {
    "title": "Learn Animals from A to Z | ABC Alphabet Animals for Kids | Fun Learning",
    "duration": "1:45",
    "views": 83,
-   "published": "2026-01-22T02:10:11.899Z"
+   "published": "2026-01-11T08:50:21.129Z"
   },
   {
    "id": "ERza69rtQYU",
@@ -901,14 +901,14 @@ window.LWF_DATA = {
    "id": "MD6gX4w5ER4",
    "title": "Learning Colors - Colorful Song for Kids",
    "duration": "1:39",
-   "views": 247,
+   "views": 249,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
    "id": "BRnfmslopxE",
    "title": "Fun with Shapes! Learning Shapes for Kids",
    "duration": "1:30",
-   "views": 374,
+   "views": 410,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
@@ -929,7 +929,7 @@ window.LWF_DATA = {
    "id": "NLt5Lf-muY4",
    "title": "Five Little Monkeys Jumping on Bed - A Cautionary Tale",
    "duration": "1:37",
-   "views": 281,
+   "views": 282,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
@@ -950,7 +950,7 @@ window.LWF_DATA = {
    "id": "vpstxMpUIEc",
    "title": "🎶 Baa Baa Black Sheep 🐑 | Classic Nursery Rhyme & Sing-Along for Kids! ✨",
    "duration": "1:35",
-   "views": 395,
+   "views": 396,
    "published": "2025-11-18T02:10:11.899Z"
   }
  ],
@@ -958,47 +958,47 @@ window.LWF_DATA = {
   {
    "id": "1D6zYyY8jxY",
    "title": "Easy Bird Names for Nursery & Preschool",
-   "views": 563
+   "views": 618
   },
   {
    "id": "73BUh52a03c",
    "title": "Learn 10 Games Names in 20 Seconds! 🎯",
-   "views": 536
+   "views": 547
   },
   {
    "id": "ZXgw5x9cVIM",
    "title": "Learn 10 Kitchen Tools in 20 Seconds! 🍽️",
-   "views": 358
+   "views": 360
   },
   {
    "id": "zo1q-Uwo82U",
    "title": "10 Flower Names for Kids 🌼 #ShortsKids Learn Flower Names Fast 🌷",
-   "views": 414
+   "views": 416
   },
   {
    "id": "-1axwog-abc",
    "title": "Learn 10 Transport Names in 20 Seconds! 🚀",
-   "views": 439
+   "views": 442
   },
   {
    "id": "fw1R5pvmCUo",
    "title": "Easy Vegetable Names for Nursery & Preschool",
-   "views": 291
+   "views": 293
   },
   {
    "id": "AdyD2JSRDE8",
    "title": "Animal Names for Kids | Fun Learning 🦒10 Animals Challenge for Kids 🐵",
-   "views": 276
+   "views": 277
   },
   {
    "id": "6ixyH-0sTgI",
    "title": "10 Fruits Name for Kids 🌈 #Shorts",
-   "views": 236
+   "views": 237
   },
   {
    "id": "hPXNze8y4zk",
    "title": "1 to 10 Number Counting | Preschool Learning #shorts",
-   "views": 693
+   "views": 694
   },
   {
    "id": "_trHKogRgcs",
@@ -1008,37 +1008,37 @@ window.LWF_DATA = {
   {
    "id": "g1zKZ-NZffA",
    "title": "Best Counting Video for Kids | 41–50",
-   "views": 199
+   "views": 201
   },
   {
    "id": "ejWG8GlKERc",
    "title": "(Topic) for Kids | Learning wiEasy Counting 81 to 90 for Preschool Kids",
-   "views": 219
+   "views": 221
   },
   {
    "id": "dh4gqwqBBiE",
    "title": "Easy Counting 31 to 40 for Preschool Kids",
-   "views": 256
+   "views": 257
   },
   {
    "id": "6ujXmbwtdoo",
    "title": "Easy Counting 21 to 30 for Preschool Kids",
-   "views": 229
+   "views": 230
   },
   {
    "id": "DnotY1uaMkk",
    "title": "11 to 20 Counting Made Easy 🌈 #shorts",
-   "views": 264
+   "views": 265
   },
   {
    "id": "6eBar-7udkg",
    "title": "Learn 1 to 10 Counting in 20 Seconds! 🚀",
-   "views": 427
+   "views": 429
   },
   {
    "id": "m-WBSgAS28o",
    "title": "One to Ten Words in 20 Seconds! 🚀Learn Number Words 1–10 Easy for Kids 🌈",
-   "views": 446
+   "views": 448
   },
   {
    "id": "fmjKHiwxaHI",
@@ -1048,17 +1048,17 @@ window.LWF_DATA = {
   {
    "id": "P7cvi30GW_g",
    "title": "Best Counting Trick for Nursery Kids 😍",
-   "views": 646
+   "views": 647
   },
   {
    "id": "-T8pDI68vG4",
    "title": "Table of 2 in 15 Seconds! 🤩",
-   "views": 629
+   "views": 631
   },
   {
    "id": "YNM35H9iEYM",
    "title": "ABC Made Easy for Kids 🌈 | Learn Fast!",
-   "views": 891
+   "views": 894
   },
   {
    "id": "cD3eYzHSVaY",
@@ -1068,22 +1068,22 @@ window.LWF_DATA = {
   {
    "id": "XzQW4FMHiNU",
    "title": "A to Z Alphabet Song for Kids 🎵 Learn Fast!",
-   "views": 830
+   "views": 832
   },
   {
    "id": "Dr3UWgO42ZM",
    "title": "🌈✨ABC Challenge! Can You Say A to Z?",
-   "views": 887
+   "views": 889
   },
   {
    "id": "3XuL38zFzZ0",
    "title": "Kids Learn ABC Easily 😍 Fun Learning #shorts",
-   "views": 595
+   "views": 598
   },
   {
    "id": "evwyJ4KLTsM",
    "title": "Learn Counting 1 to 10 FAST 🚀 Fun Kids Learning",
-   "views": 478
+   "views": 480
   },
   {
    "id": "CK0bSk68kEE",
@@ -1103,22 +1103,22 @@ window.LWF_DATA = {
   {
    "id": "xFtEi5I-32I",
    "title": "ABC Magic Trick 🤯 Learn A to Z Super Fast!",
-   "views": 750
+   "views": 753
   },
   {
    "id": "dZNN3pRMaF0",
    "title": "Table of 7 FAST 😲 | Learn 7 Times Table Easy 🔥 #shorts",
-   "views": 500
+   "views": 504
   },
   {
    "id": "czqY52SZHCs",
    "title": "ABC in One Minute 🚀 Trending Learning Trick",
-   "views": 744
+   "views": 749
   },
   {
    "id": "cShVmZDQa2U",
    "title": "Learn ABC FAST 🚀 Easy A to Z for Kids",
-   "views": 657
+   "views": 658
   },
   {
    "id": "EEtn2x_eTUA",
@@ -1313,7 +1313,7 @@ window.LWF_DATA = {
   {
    "id": "TmVCimDtSLU",
    "title": "Learn Table of 7 FAST 😲 | 7 Times Table Trick in 15 Sec 🔥 #shorts",
-   "views": 344
+   "views": 345
   },
   {
    "id": "r-OKRsbkO-s",
@@ -1368,7 +1368,7 @@ window.LWF_DATA = {
   {
    "id": "SpM4J2rYzF8",
    "title": "Table of 6 Trick in 20 Seconds 😲 | Learn 6 Times Table Fast 🔥 #shorts",
-   "views": 276
+   "views": 277
   },
   {
    "id": "2pgfKFcFWuU",
