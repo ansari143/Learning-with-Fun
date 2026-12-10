@@ -1,11 +1,11 @@
 window.LWF_DATA = {
- "updated": "2026-12-10T03:31:02.593Z",
+ "updated": "2026-12-10T23:24:01.696Z",
  "videos": [
   {
    "id": "APE72qpazII",
    "title": "January to December for Toddlers | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:35",
-   "views": 0,
+   "views": 1,
    "published": "2026-12-09T11:30:06.934Z"
   },
   {
@@ -223,14 +223,14 @@ window.LWF_DATA = {
    "title": "Learn 1 to 10 Counting in 1 Minute 😲 | Numbers for Kids 🔥 | Fun Learning Video",
    "duration": "0:46",
    "views": 16,
-   "published": "2026-05-21T23:29:51.042Z"
+   "published": "2026-05-14T23:24:01.696Z"
   },
   {
    "id": "HnQKSf3RNBY",
    "title": "Learn A to Z in 1 Minute 😲 | ABCD Easy Trick for Kids 🔥 | Alphabet Fun Learning",
    "duration": "1:27",
    "views": 28,
-   "published": "2026-05-21T23:29:51.042Z"
+   "published": "2026-05-14T23:24:01.696Z"
   },
   {
    "id": "_-aXm8_ZehM",
@@ -454,7 +454,7 @@ window.LWF_DATA = {
    "title": "Learn Table of 4 in 4 Minutes 😲 | 4 Times Table for Kids | Fun & Easy Trick 🔥",
    "duration": "0:58",
    "views": 35,
-   "published": "2026-04-22T02:10:11.899Z"
+   "published": "2026-04-14T23:24:01.696Z"
   },
   {
    "id": "EIO__jaLypg",
@@ -635,7 +635,7 @@ window.LWF_DATA = {
    "id": "9kCn47h_V9Q",
    "title": "ABC Phonics Song for Kids | A to Z Alphabet Learning with Fun Rhymes & Sounds",
    "duration": "5:04",
-   "views": 503,
+   "views": 504,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
@@ -922,7 +922,7 @@ window.LWF_DATA = {
    "id": "BRnfmslopxE",
    "title": "Fun with Shapes! Learning Shapes for Kids",
    "duration": "1:30",
-   "views": 417,
+   "views": 427,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
