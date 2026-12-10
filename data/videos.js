@@ -1,5 +1,5 @@
 window.LWF_DATA = {
- "updated": "2026-12-09T11:54:06.934Z",
+ "updated": "2026-12-10T03:31:02.593Z",
  "videos": [
   {
    "id": "APE72qpazII",
@@ -12,7 +12,7 @@ window.LWF_DATA = {
    "id": "-TtaGLFn9M8",
    "title": "Fruits for Kids | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "16:22",
-   "views": 15,
+   "views": 16,
    "published": "2026-12-07T11:54:06.934Z"
   },
   {
@@ -26,7 +26,7 @@ window.LWF_DATA = {
    "id": "NLhxo-tHNCs",
    "title": "Colors with Toys & Animals | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:53",
-   "views": 0,
+   "views": 1,
    "published": "2026-12-02T11:54:06.934Z"
   },
   {
@@ -922,7 +922,7 @@ window.LWF_DATA = {
    "id": "BRnfmslopxE",
    "title": "Fun with Shapes! Learning Shapes for Kids",
    "duration": "1:30",
-   "views": 411,
+   "views": 417,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
@@ -972,1087 +972,1087 @@ window.LWF_DATA = {
   {
    "id": "1D6zYyY8jxY",
    "title": "Easy Bird Names for Nursery & Preschool",
-   "views": 575
+   "views": 0
   },
   {
    "id": "73BUh52a03c",
    "title": "Learn 10 Games Names in 20 Seconds! 🎯",
-   "views": 539
+   "views": 0
   },
   {
    "id": "ZXgw5x9cVIM",
    "title": "Learn 10 Kitchen Tools in 20 Seconds! 🍽️",
-   "views": 358
+   "views": 0
   },
   {
    "id": "zo1q-Uwo82U",
    "title": "10 Flower Names for Kids 🌼 #ShortsKids Learn Flower Names Fast 🌷",
-   "views": 413
+   "views": 0
   },
   {
    "id": "-1axwog-abc",
    "title": "Learn 10 Transport Names in 20 Seconds! 🚀",
-   "views": 439
+   "views": 0
   },
   {
    "id": "fw1R5pvmCUo",
    "title": "Easy Vegetable Names for Nursery & Preschool",
-   "views": 291
+   "views": 0
   },
   {
    "id": "AdyD2JSRDE8",
    "title": "Animal Names for Kids | Fun Learning 🦒10 Animals Challenge for Kids 🐵",
-   "views": 276
+   "views": 0
   },
   {
    "id": "6ixyH-0sTgI",
    "title": "10 Fruits Name for Kids 🌈 #Shorts",
-   "views": 236
+   "views": 0
   },
   {
    "id": "hPXNze8y4zk",
    "title": "1 to 10 Number Counting | Preschool Learning #shorts",
-   "views": 692
+   "views": 0
   },
   {
    "id": "_trHKogRgcs",
    "title": "91 to 100 Counting Made Easy | Nursery & Kindergarten Learning",
-   "views": 178
+   "views": 0
   },
   {
    "id": "g1zKZ-NZffA",
    "title": "Best Counting Video for Kids | 41–50",
-   "views": 200
+   "views": 0
   },
   {
    "id": "ejWG8GlKERc",
    "title": "(Topic) for Kids | Learning wiEasy Counting 81 to 90 for Preschool Kids",
-   "views": 219
+   "views": 0
   },
   {
    "id": "dh4gqwqBBiE",
    "title": "Easy Counting 31 to 40 for Preschool Kids",
-   "views": 256
+   "views": 0
   },
   {
    "id": "6ujXmbwtdoo",
    "title": "Easy Counting 21 to 30 for Preschool Kids",
-   "views": 230
+   "views": 0
   },
   {
    "id": "DnotY1uaMkk",
    "title": "11 to 20 Counting Made Easy 🌈 #shorts",
-   "views": 265
+   "views": 0
   },
   {
    "id": "6eBar-7udkg",
    "title": "Learn 1 to 10 Counting in 20 Seconds! 🚀",
-   "views": 432
+   "views": 0
   },
   {
    "id": "m-WBSgAS28o",
    "title": "One to Ten Words in 20 Seconds! 🚀Learn Number Words 1–10 Easy for Kids 🌈",
-   "views": 449
+   "views": 0
   },
   {
    "id": "fmjKHiwxaHI",
    "title": "The Easiest ABC Trick Every Kid Will Love! Learn A to Z Quickly 🚀 Fun Alphabet",
-   "views": 1500
+   "views": 0
   },
   {
    "id": "P7cvi30GW_g",
    "title": "Best Counting Trick for Nursery Kids 😍",
-   "views": 647
+   "views": 0
   },
   {
    "id": "-T8pDI68vG4",
    "title": "Table of 2 in 15 Seconds! 🤩",
-   "views": 639
+   "views": 0
   },
   {
    "id": "YNM35H9iEYM",
    "title": "ABC Made Easy for Kids 🌈 | Learn Fast!",
-   "views": 902
+   "views": 0
   },
   {
    "id": "cD3eYzHSVaY",
    "title": "ABC Challenge! Can You Say A to Z? 🤩",
-   "views": 809
+   "views": 0
   },
   {
    "id": "XzQW4FMHiNU",
    "title": "A to Z Alphabet Song for Kids 🎵 Learn Fast!",
-   "views": 830
+   "views": 0
   },
   {
    "id": "Dr3UWgO42ZM",
    "title": "🌈✨ABC Challenge! Can You Say A to Z?",
-   "views": 889
+   "views": 0
   },
   {
    "id": "3XuL38zFzZ0",
    "title": "Kids Learn ABC Easily 😍 Fun Learning #shorts",
-   "views": 596
+   "views": 0
   },
   {
    "id": "evwyJ4KLTsM",
    "title": "Learn Counting 1 to 10 FAST 🚀 Fun Kids Learning",
-   "views": 478
+   "views": 0
   },
   {
    "id": "CK0bSk68kEE",
    "title": "Kids Learn ABC Easily 😍 Fun Learning #shorts",
-   "views": 24000
+   "views": 0
   },
   {
    "id": "0lN3J801Crw",
    "title": "ABC Magic Trick 🤯 Learn A to Z Super Fast!",
-   "views": 1400
+   "views": 0
   },
   {
    "id": "yE4SosOlQ3I",
    "title": "Learn ABC FAST 🚀 Easy Alphabet for Kids",
-   "views": 2000
+   "views": 0
   },
   {
    "id": "xFtEi5I-32I",
    "title": "ABC Magic Trick 🤯 Learn A to Z Super Fast!",
-   "views": 753
+   "views": 0
   },
   {
    "id": "dZNN3pRMaF0",
    "title": "Table of 7 FAST 😲 | Learn 7 Times Table Easy 🔥 #shorts",
-   "views": 502
+   "views": 0
   },
   {
    "id": "czqY52SZHCs",
    "title": "ABC in One Minute 🚀 Trending Learning Trick",
-   "views": 749
+   "views": 0
   },
   {
    "id": "cShVmZDQa2U",
    "title": "Learn ABC FAST 🚀 Easy A to Z for Kids",
-   "views": 660
+   "views": 0
   },
   {
    "id": "EEtn2x_eTUA",
    "title": "Learn 2 Table Without Mistakes 🔥 Viral Shorts",
-   "views": 436
+   "views": 0
   },
   {
    "id": "xptg3-3l1LY",
    "title": "4 Times Table in One Minute 🚀 Fun Learning Trick",
-   "views": 378
+   "views": 0
   },
   {
    "id": "WeJyFZEFclE",
    "title": "6 Table Fast Challenge 😱 Can You Do It? Learn 6 Table Without Mistakes 🔥 Viral Shorts",
-   "views": 343
+   "views": 0
   },
   {
    "id": "9OBbgPwiBlI",
    "title": "5 Times Table in One Minute 🚀 Fun Learning Trick",
-   "views": 250
+   "views": 0
   },
   {
    "id": "ITujBX-jS7g",
    "title": "Most Viral Counting Video 😲🔥 Learn Fast!",
-   "views": 362
+   "views": 0
   },
   {
    "id": "o-JwAF2GdBk",
    "title": "2 Times Table in One Minute 🚀 Fun Learning Trick",
-   "views": 380
+   "views": 0
   },
   {
    "id": "QrIIYSabJGU",
    "title": "Table of 4 Made EASY ✅ Learn in Seconds!",
-   "views": 287
+   "views": 0
   },
   {
    "id": "THlQjbiIBog",
    "title": "2 Table Fast Challenge 😱 Can You Do It?",
-   "views": 312
+   "views": 0
   },
   {
    "id": "HLuWDOWYecQ",
    "title": "3 Table Fast Challenge 😱 Can You Do It?",
-   "views": 405
+   "views": 0
   },
   {
    "id": "ZKty-0wNE0c",
    "title": "2 Times Table Magic Trick 🤯 Learn Super Fast!",
-   "views": 406
+   "views": 0
   },
   {
    "id": "gJGys6h77os",
    "title": "1 to 10 for Kids 👧🧒 Super Easy Counting Learn Counting Without Mistakes 🔥 Viral Shorts",
-   "views": 394
+   "views": 0
   },
   {
    "id": "cUKQrTERmWw",
    "title": "6 Table Fast Challenge 😱 Can You Do It?",
-   "views": 317
+   "views": 0
   },
   {
    "id": "PZ26ks9xemI",
    "title": "6 Times Table Magic Trick 🤯 Learn Super Fast!",
-   "views": 242
+   "views": 0
   },
   {
    "id": "tOKGuO5j_2w",
    "title": "2 Times Table in One Minute 🚀 Fun Learning Trick",
-   "views": 303
+   "views": 0
   },
   {
    "id": "u8vwHdBQTac",
    "title": "Easy A to Z for Kids 👧🧒 Super Fast Learning ABC in One Minute 🚀 Fun Learning Trick",
-   "views": 375
+   "views": 0
   },
   {
    "id": "efkpjtoXa4s",
    "title": "ABC Magic Trick 🤯 Learn A to Z Super Fast!",
-   "views": 409
+   "views": 0
   },
   {
    "id": "5XRTKOxutKo",
    "title": "Most Viral Table of 2 Trick 😲🔥",
-   "views": 341
+   "views": 0
   },
   {
    "id": "xoGI9KujVug",
    "title": "Sunday to Saturday Made EASY ✅ Learn Fast!",
-   "views": 287
+   "views": 0
   },
   {
    "id": "_yTd3_a-G_g",
    "title": "Kids Learn A to Z Easily 😍 #shorts",
-   "views": 342
+   "views": 0
   },
   {
    "id": "pwj3fqVRZrA",
    "title": "Table of 3 Made EASY ✅ Learn in Seconds!",
-   "views": 262
+   "views": 0
   },
   {
    "id": "ZD0T_3DkjvE",
    "title": "Counting 1–10 Challenge 😱 Can You Count Fast?",
-   "views": 421
+   "views": 0
   },
   {
    "id": "OfUK06h--QI",
    "title": "1 to 10 for Kids 👧🧒 Super Easy Counting",
-   "views": 372
+   "views": 0
   },
   {
    "id": "dBjp1ESbRfs",
    "title": "1 to 10 Counting in 20 Seconds 😲🔥 #shorts",
-   "views": 366
+   "views": 0
   },
   {
    "id": "3PhUCWm1yoo",
    "title": "ABC Learning Trick 🚀 Learn A to Z Super Fast!",
-   "views": 502
+   "views": 0
   },
   {
    "id": "vHNUkgwjmQo",
    "title": "4 Times Table in One Minute 🚀 Viral Learning Trick",
-   "views": 452
+   "views": 0
   },
   {
    "id": "AF5W3l7xhcA",
    "title": "A to Z Made EASY ✅ Learn Fast!",
-   "views": 1000
+   "views": 0
   },
   {
    "id": "t4gFKW8lCK0",
    "title": "Table of 3 FAST 😲 | Learn 3 Times Table Easy 🔥 #shorts",
-   "views": 386
+   "views": 0
   },
   {
    "id": "b2oHPd5qYhU",
    "title": "Table of 2 FAST 😲 | Learn 2 Times Table Easy 🔥 #shorts",
-   "views": 295
+   "views": 0
   },
   {
    "id": "wipWF6sX4rc",
    "title": "Table of 3 FAST 😲 | Learn 3 Times Table Easy 🔥 #shorts",
-   "views": 268
+   "views": 0
   },
   {
    "id": "sMtmhazIQuA",
    "title": "Table of 6 in 15 Seconds 😲 | Learn 6 Times Table FAST 🔥 #shorts",
-   "views": 301
+   "views": 0
   },
   {
    "id": "-Dc008xTFw4",
    "title": "Tables 1 to 10 in Minutes 😲 | Learn Multiplication FAST for Kids 🔥 #shorts",
-   "views": 388
+   "views": 0
   },
   {
    "id": "cf00ArUw41w",
    "title": "Table of 4 in 15 Seconds 😲 | Learn 4 Times Table FAST 🔥 #shorts",
-   "views": 257
+   "views": 0
   },
   {
    "id": "doobEb5tNHI",
    "title": "Table of 2 in 10 Seconds 😲 | Learn 2 Times Table FAST 🔥 #shorts",
-   "views": 264
+   "views": 0
   },
   {
    "id": "ojaaYO-4chA",
    "title": "Table of 5 in 10 Seconds 😲 | Learn 5 Times Table FAST 🔥 #shorts",
-   "views": 222
+   "views": 0
   },
   {
    "id": "HZq6yuWkB50",
    "title": "Table of 6 in 15 Seconds 😲 | Learn 6 Times Table FAST 🔥 #shorts",
-   "views": 382
+   "views": 0
   },
   {
    "id": "kzSfg6rLGtU",
    "title": "Learn Table of 5 FAST 😲 | 5 Times Table Trick in 10 Sec 🔥 #shorts",
-   "views": 307
+   "views": 0
   },
   {
    "id": "z7J_7vI7Ybw",
    "title": "Learn Table of 6 FAST 😲 | 6 Times Table Trick in 15 Sec 🔥 #shorts",
-   "views": 311
+   "views": 0
   },
   {
    "id": "7H2qeppD-9w",
    "title": "Learn Table of 3 FAST 😲 | 3 Times Table Trick in 15 Sec 🔥 #shorts",
-   "views": 278
+   "views": 0
   },
   {
    "id": "TmVCimDtSLU",
    "title": "Learn Table of 7 FAST 😲 | 7 Times Table Trick in 15 Sec 🔥 #shorts",
-   "views": 344
+   "views": 0
   },
   {
    "id": "r-OKRsbkO-s",
    "title": "Table of 4 in 15 Seconds 😲 | Learn 4 Times Table FAST 🔥 #shorts",
-   "views": 311
+   "views": 0
   },
   {
    "id": "qDOIZsUK2hA",
    "title": "Table of 5 Trick in 15 Seconds 😲 | Fastest Way to Learn 5 Table 🔥 #shorts",
-   "views": 230
+   "views": 0
   },
   {
    "id": "BGPJTByx3Jo",
    "title": "Table of 7 FAST 😲 | Learn 7 Times Table in 15 Sec 🔥 #shorts",
-   "views": 273
+   "views": 0
   },
   {
    "id": "J0_UliuOrGs",
    "title": "Table of 2 FAST 😲 | Learn 2 Times Table in 10 Sec 🔥 #shorts",
-   "views": 355
+   "views": 0
   },
   {
    "id": "CYoty1sIBEw",
    "title": "Table of 3 FAST 😲 | Learn 3 Times Table in 15 Sec 🔥 #shorts",
-   "views": 343
+   "views": 0
   },
   {
    "id": "5UVbMFay_s0",
    "title": "1 to 10 in 10 Seconds 😲 | Learn Counting FAST 🔥 #shorts",
-   "views": 437
+   "views": 0
   },
   {
    "id": "7DSOJR6za8U",
    "title": "Learn Table of 7 FAST 😲 | 7 Table Trick in 20 Seconds 🔥 #shorts",
-   "views": 241
+   "views": 0
   },
   {
    "id": "ULZc_PwpA14",
    "title": "1 to 10 in 10 Seconds 😲 | Learn Counting FAST 🔥 #shorts",
-   "views": 571
+   "views": 0
   },
   {
    "id": "-LpRp4mmpI8",
    "title": "Table of 5 Easy Trick 😲 | Learn 5 Times Table Fast for Kids 🔥 (Step-by-Step Method)",
-   "views": 359
+   "views": 0
   },
   {
    "id": "eD_V8yg-0gg",
    "title": "Learn Table of 6 FAST 😲 | 6 Table Trick in 15 Seconds 🔥 #shorts",
-   "views": 270
+   "views": 0
   },
   {
    "id": "SpM4J2rYzF8",
    "title": "Table of 6 Trick in 20 Seconds 😲 | Learn 6 Times Table Fast 🔥 #shorts",
-   "views": 277
+   "views": 0
   },
   {
    "id": "2pgfKFcFWuU",
    "title": "7 Days in 15 Seconds 😲 | Learn Week Names Fast 🔥 #shorts",
-   "views": 262
+   "views": 0
   },
   {
    "id": "K622jXhQFZ4",
    "title": "able of 7 in 15 Seconds 😲 | Learn 7 Times Table FAST 🔥 #shorts",
-   "views": 247
+   "views": 0
   },
   {
    "id": "djpqV9Ao4GY",
    "title": "7 Days in 15 Seconds 😲 | Learn Week Names Fast 🔥 #shorts",
-   "views": 313
+   "views": 0
   },
   {
    "id": "yR4Q4eDJsrA",
    "title": "Days of the Week in 15 Seconds 😲 | Learn Week Names Fast 🔥 #shorts",
-   "views": 336
+   "views": 0
   },
   {
    "id": "Z9xrWuZqbMU",
    "title": "Table of 3 in 15 Seconds 😲 | Learn 3 Times Table Fast 🔥 #shorts",
-   "views": 417
+   "views": 0
   },
   {
    "id": "OAwXCEW9ils",
    "title": "Table of 4 in 20 Seconds 😲 | Learn 4 Times Table Fast 🔥 #shorts",
-   "views": 457
+   "views": 0
   },
   {
    "id": "Izqmd_Mpixc",
    "title": "Table of 6 in 20 Seconds 😲 | Learn 6 Times Table Fast 🔥 #shorts",
-   "views": 362
+   "views": 0
   },
   {
    "id": "tBfRMjNOp4k",
    "title": "Table of 4 in 20 Seconds 😲 | Learn 4 Times Table Fast 🔥 #shorts",
-   "views": 386
+   "views": 0
   },
   {
    "id": "U-X4M40aXpE",
    "title": "Table of 3 in 20 Seconds 😲 | Learn 3 Times Table Fast 🔥 #shorts",
-   "views": 449
+   "views": 0
   },
   {
    "id": "CkJaHGg1v5U",
    "title": "Table of 3 in 15 Seconds 😲 | Learn 3 Times Table FAST 🔥 #shorts",
-   "views": 593
+   "views": 0
   },
   {
    "id": "yft3ODsqFWQ",
    "title": "1 to 10 Counting 😲 | Learn Numbers for Kids Fast 🔥 #shorts",
-   "views": 466
+   "views": 0
   },
   {
    "id": "sJhWBG5xkPY",
    "title": "Learn Table of 4 FAST 😲 | 4 Times Table Trick in 15 Sec 🔥 #shorts",
-   "views": 438
+   "views": 0
   },
   {
    "id": "gVE9yHcMyf8",
    "title": "Table of 3 in 20 Seconds 😲 | Learn 3 Times Table Fast 🔥 #shorts",
-   "views": 264
+   "views": 0
   },
   {
    "id": "3o_mTcQDUGs",
    "title": "A to Z in 20 Seconds 😲 | Learn ABCD Fast for Kids 🔥 #shorts",
-   "views": 645
+   "views": 0
   },
   {
    "id": "EP6fVfg9KCo",
    "title": "Days of the Week in 20 Seconds 😲 | Sunday to Saturday Fast 🔥 #shorts",
-   "views": 331
+   "views": 0
   },
   {
    "id": "s9ljzTWxVyY",
    "title": "Table of 6 in 20 Seconds 😲 | Learn 6 Times Table Fast 🔥 #shorts",
-   "views": 292
+   "views": 0
   },
   {
    "id": "wQhuIp2t3QM",
    "title": "Table of 4 in 20 Seconds 😲 | Learn 4 Times Table Fast 🔥 #shorts",
-   "views": 255
+   "views": 0
   },
   {
    "id": "5JSvFIKEN1M",
    "title": "Table of 2 in 15 Seconds 😲 | Learn 2 Times Table Fast 🔥 #shorts",
-   "views": 269
+   "views": 0
   },
   {
    "id": "9Qq2VAV88Xk",
    "title": "Table of 3 Easy Trick 😲 | Learn 3 Times Table Fast for Kids 🔥 (New Method)",
-   "views": 546
+   "views": 0
   },
   {
    "id": "YiKUxRL2NEo",
    "title": "Table of 5 in 10 Seconds 😲 | Learn 5 Times Table FAST 🔥 #shorts",
-   "views": 300
+   "views": 0
   },
   {
    "id": "IludAx6u_Kc",
    "title": "Table of 2 in 15 Seconds 😲 | Learn 2 Times Table Fast 🔥 #shorts",
-   "views": 241
+   "views": 0
   },
   {
    "id": "dMUf5IV6aFo",
    "title": "Table of 4 in 20 Seconds 😲 | Learn 4 Times Table Fast 🔥 #shorts",
-   "views": 244
+   "views": 0
   },
   {
    "id": "OUzgIV7bJDI",
    "title": "Table of 5 in 15 Seconds 😲 | Learn 5 Times Table Fast 🔥 #shorts",
-   "views": 263
+   "views": 0
   },
   {
    "id": "-M8FC6AIPSs",
    "title": "Table of 5 in 15 Seconds 😲 | Learn 5 Times Table Fast 🔥 #shorts",
-   "views": 337
+   "views": 0
   },
   {
    "id": "Jn9Up2z-_sI",
    "title": "✨1 to 10 FAST 😲 | Learn Counting in 20 Seconds 🔥 #shorts",
-   "views": 587
+   "views": 0
   },
   {
    "id": "eq9IuS3ygWo",
    "title": "Table of 3 in 30 Seconds 😲 | Learn 3 Times Table Fast 🔥 #shorts",
-   "views": 583
+   "views": 0
   },
   {
    "id": "khRW2KpRZpA",
    "title": "A for Apple Ant Axe  Airplane | ABC Phonics Song for Kids",
-   "views": 3400
+   "views": 0
   },
   {
    "id": "d7PCpMZolVA",
    "title": "A to Z Alphabet Song 🎶 | Easy ABC for Toddlers",
-   "views": 3800
+   "views": 0
   },
   {
    "id": "g1XAMCWpaxY",
    "title": "ABC Alphabet A to Z 🎶 | Learn Letters Fast | Kids Learning Short",
-   "views": 4000
+   "views": 0
   },
   {
    "id": "FhIWroDKpko",
    "title": "A to Z ABC Song 🎵 | Learn Alphabet Fast | Kids Learning Short",
-   "views": 5400
+   "views": 0
   },
   {
    "id": "4kEmHVN-sDg",
    "title": "Table of 2 in 15 Seconds | Learn Multiplication Fast for Kids",
-   "views": 2000
+   "views": 0
   },
   {
    "id": "-s1Ldx-HMCc",
    "title": "A to Z Alphabet 🔤 Very Very Fast Learning | ABC for Kids | 12 Sec",
-   "views": 3600
+   "views": 0
   },
   {
    "id": "0OBkBJpwBYU",
    "title": "A to Z Alphabet in Seconds 🔤 | Super Fast Kids Learning",
-   "views": 3100
+   "views": 0
   },
   {
    "id": "u8ayw-_zOI8",
    "title": "A to Z Alphabet Song 🔤 | Learn ABC in 15 Seconds | Kids Learning Short",
-   "views": 2800
+   "views": 0
   },
   {
    "id": "9AzKEseaWGk",
    "title": "Banana Song 🍌 | Fun Fruit Rhyme for Kids",
-   "views": 2000
+   "views": 0
   },
   {
    "id": "3xrD-F96SxU",
    "title": "ABC Animals A–D 🐶🦁 | Learn Alphabet | Kids Shorts",
-   "views": 6500
+   "views": 0
   },
   {
    "id": "5v9krAq3ftQ",
    "title": "Clap Your Hands 👏 | Action Song for Kids",
-   "views": 3400
+   "views": 0
   },
   {
    "id": "bOGx80N8Ag0",
    "title": "Duck Says Quack 🦆 | Animal Sound Song for Kids",
-   "views": 1900
+   "views": 0
   },
   {
    "id": "NFNZxf8IdJ8",
    "title": "Hello Sun ☀️ | Good Morning Song for Kids",
-   "views": 1400
+   "views": 0
   },
   {
    "id": "ZGtI7KYsz8s",
    "title": "Wheels on the Bus 🚌 | Short Kids Rhyme | Nursery Song",
-   "views": 1200
+   "views": 0
   },
   {
    "id": "ojk7QnPT64k",
    "title": "Baby Elephant 🐘 | Fun Animal Rhyme for Kids",
-   "views": 1500
+   "views": 0
   },
   {
    "id": "0Fg5cjFEUWs",
    "title": "B for Ball ⚽ | ABC Learning Song | Kids Phonics Rhyme",
-   "views": 1600
+   "views": 0
   },
   {
    "id": "UGD-hmOc4lY",
    "title": "A for Apple 🍎 | ABC Phonics Song for Kids | Learn Alphabet",
-   "views": 2100
+   "views": 0
   },
   {
    "id": "KPraTmFpow0",
    "title": "Meow Meow Kitty 🐱 | Cute Animal Song for Kids",
-   "views": 1500
+   "views": 0
   },
   {
    "id": "6FEN6eNR2aY",
    "title": "Learn ABC with Countries Around the World  | Learning with Fun 🌈✨",
-   "views": 4100
+   "views": 0
   },
   {
    "id": "J1f7pE0jM6Y",
    "title": "Learn ABC with Countries Around the World",
-   "views": 4600
+   "views": 0
   },
   {
    "id": "y-sxuhHr4FE",
    "title": "A-Z Countries Flags Challenge | How Many Can You Name? 🌈 #ABCKids #LearningGames #KidsPhonics",
-   "views": 4200
+   "views": 0
   },
   {
    "id": "545NbUFt-7g",
    "title": "A for Apple 🍎 B for Ball ⚽ | Kids ABC Song",
-   "views": 4200
+   "views": 0
   },
   {
    "id": "Mjm3lu8yhQM",
    "title": "A to Z in 30 Sec | ABC Phonics for Kids | Learning with Fun",
-   "views": 4000
+   "views": 0
   },
   {
    "id": "XZlp-rdbOaU",
    "title": "Guess the Alphabet With These Cool Pictures!",
-   "views": 4100
+   "views": 0
   },
   {
    "id": "3lAbOIc71N8",
    "title": "Q to T Phonics Song 👑 Queen, Rocket & Tiger Fun!",
-   "views": 5500
+   "views": 0
   },
   {
    "id": "At6zB5awrag",
    "title": "Baby Shark Dance Fun for Kids 🦈 | Toddler Favorite Rhyme",
-   "views": 4900
+   "views": 0
   },
   {
    "id": "wxGwvL7JBsA",
    "title": "M to P Phonics Song 🐒 Monkey, Owl & Parrot Fun!",
-   "views": 11000
+   "views": 0
   },
   {
    "id": "eSaGfvCfjOI",
    "title": "I to L Phonics Song 🍦 Ice Cream, Jug & Lion Fun!",
-   "views": 6900
+   "views": 0
   },
   {
    "id": "-sHnEinjwkQ",
    "title": "E to H Phonics Song 🐘 Elephant, Fish & Guitar Fun!",
-   "views": 11000
+   "views": 0
   },
   {
    "id": "zzRE9z2qKIc",
    "title": "Learn ABCs With Fun Animations and Surprising Words!",
-   "views": 7200
+   "views": 0
   },
   {
    "id": "QIcSa5cxFvQ",
    "title": "What's the BEST Way to Teach Kids Y and Z with FUN Videos?",
-   "views": 9900
+   "views": 0
   },
   {
    "id": "QYGXh_xZIqM",
    "title": "Can You Guess These W and X Words? Try It Now!",
-   "views": 12000
+   "views": 0
   },
   {
    "id": "OLLw4mMt0z0",
    "title": "SHOCKINGLY Simple Way Kids Can Learn U & V Phonics",
-   "views": 10000
+   "views": 0
   },
   {
    "id": "zvwskoppV_4",
    "title": "What's the BEST Way to Learn S and T Phonics with Fun Animations?",
-   "views": 61000
+   "views": 0
   },
   {
    "id": "8yE-_oeaCBI",
    "title": "Q & R Phonics Song 👑 Queen, Rabbit & Rocket Fun!",
-   "views": 10000
+   "views": 0
   },
   {
    "id": "hg3NHrxR6II",
    "title": "O & P Phonics Song 🦉 Owl, Pig & Parrot Fun!",
-   "views": 40000
+   "views": 0
   },
   {
    "id": "7Q93RbQuMgE",
    "title": "M & N Phonics Fun 🎶 Monkey, Moon & Noodles!",
-   "views": 11000
+   "views": 0
   },
   {
    "id": "Vm-c09u9_oM",
    "title": "K & L Phonics Song for Kids 🎵 Kite, Lion & More! #phonicsforkids",
-   "views": 10000
+   "views": 0
   },
   {
    "id": "nD7w-PnlDbA",
    "title": "The Brave Little Ant 🐜 | Short Moral Story for Kids",
-   "views": 7200
+   "views": 0
   },
   {
    "id": "YFWei9-wNd4",
    "title": "Learn I & J Sounds! 🍦🎈 Fun ABC Phonics for Kids",
-   "views": 10000
+   "views": 0
   },
   {
    "id": "8jF_rEd-8KM",
    "title": "G & H Phonics 🎵 | Fun ABC Learning for Toddlers 👶✨",
-   "views": 10000
+   "views": 0
   },
   {
    "id": "oshdb5DYyiw",
    "title": "Learn Letter E & F 🎵 ABC Phonics for Kids & ELS 🌟",
-   "views": 11000
+   "views": 0
   },
   {
    "id": "x9vhiB5ad0w",
    "title": "Learning Letters C to D Is Super Fun for Kids 🎶🐱🐬",
-   "views": 26000
+   "views": 0
   },
   {
    "id": "1oaQx0C5LBk",
    "title": "ABC Phonics A B Song 🎵 Learn 3 Words Each Letter!",
-   "views": 13000
+   "views": 0
   },
   {
    "id": "ZrSlJr-2QIM",
    "title": "Learn ABC with Countries Around the World! 🗺️ Fun Alphabet Song #abcsong #kidseducation",
-   "views": 242000
+   "views": 0
   },
   {
    "id": "tsuWQIDk1cQ",
    "title": "ABC Phonics Song for Toddlers | A to Z Learning with Fun Rhymes & Sounds 🎶🍎🐘",
-   "views": 29000
+   "views": 0
   },
   {
    "id": "uAubtC9b7Eg",
    "title": "🌍 ABC Countries Phonics Song for Kids | Fun A to Z World Tour | Learn Letters & Countries 🌟",
-   "views": 34000
+   "views": 0
   },
   {
    "id": "fT8k9m43Svo",
    "title": "🚀 Learning the Letter U to Z | Fun ABC Phonics Song for Kids | Preschool & Kindergarten Education",
-   "views": 77000
+   "views": 0
   },
   {
    "id": "63ETm9eetX0",
    "title": "Learning the Letter P to T Is Actually Really Fun for Kids 🎵🚂",
-   "views": 23000
+   "views": 0
   },
   {
    "id": "-G3OcwS10_M",
    "title": "Learning the Letter K to O Is Actually Really Fun for Kids 🎵🪁",
-   "views": 22000
+   "views": 0
   },
   {
    "id": "AcMdH1E3s-U",
    "title": "Learning the Letter F to J Is Actually Really Fun for Kids 🎶🐟",
-   "views": 86000
+   "views": 0
   },
   {
    "id": "wgwI-Rectrg",
    "title": "Learning the Letter A to E Is Actually Really Fun for Kids 🍎🎵",
-   "views": 116000
+   "views": 0
   },
   {
    "id": "FznvzmIXWMk",
    "title": "Solar System Song 🌍 | Learn Planets with Rhymes! 🚀",
-   "views": 35000
+   "views": 0
   },
   {
    "id": "vWYB5EQB7QA",
    "title": "1 to 10 Counting Rhyme for Kids | Fun Learning 🎈🚗🌟",
-   "views": 69000
+   "views": 0
   },
   {
    "id": "SZQMPwAYJ5E",
    "title": "1 to 10 Numbers for Kids | Fun with Emojis!",
-   "views": 25000
+   "views": 0
   },
   {
    "id": "IOddfqfbs-8",
    "title": "Learning the Letter A to Z Is Actually Really Fun for Kids",
-   "views": 59000
+   "views": 0
   },
   {
    "id": "ONgDsFGz0Xw",
    "title": "Learning Fruit Name for Toddlers 🍊🍉 | Learn & Play",
-   "views": 15000
+   "views": 0
   },
   {
    "id": "Z2oMLRpoSNQ",
    "title": "A to Z Phonics Song 🎵 | ABC Rhymes for Kids",
-   "views": 17000
+   "views": 0
   },
   {
    "id": "zVGr-P81Iug",
    "title": "Learn Letters V to Z 🔤 | Kids ABC Rhymes",
-   "views": 58000
+   "views": 0
   },
   {
    "id": "KOnRgjPNUGQ",
    "title": "J to U ABC Song for Kids | Fun Phonics & Vocabulary with Animation 🎶🧲🦄",
-   "views": 42000
+   "views": 0
   },
   {
    "id": "3gExAmQeEMg",
    "title": "Learn Letters A to I | Fun ABC Phonics Song for Kids 🎶✨",
-   "views": 24000
+   "views": 0
   },
   {
    "id": "8ZchoXfo-L0",
    "title": "Learning the Letter Z Is Actually Really Fun for Kids",
-   "views": 94000
+   "views": 0
   },
   {
    "id": "pNfBubxwZEc",
    "title": "Learning the Letter Y Is Actually Really Fun for Kids",
-   "views": 59000
+   "views": 0
   },
   {
    "id": "IuOwek83hrY",
    "title": "Learning the Letter X Is Actually Really Fun for Kids",
-   "views": 220000
+   "views": 0
   },
   {
    "id": "eLzxtKkSSng",
    "title": "Learning the Letter W Is Actually Really Fun for Kids",
-   "views": 55000
+   "views": 0
   },
   {
    "id": "q5DSs9U1lME",
    "title": "Learning the Letter V Is Actually Really Fun for Kids",
-   "views": 46000
+   "views": 0
   },
   {
    "id": "ECXysqWwt8M",
    "title": "Learning the Letter U | Fun ABC Phonics Song for Kids 🎶 | Alphabet Learning & Educational Video",
-   "views": 45000
+   "views": 0
   },
   {
    "id": "yJeXFFGpAYo",
    "title": "Learning the Letter T Is Actually Really Fun for Kids",
-   "views": 71000
+   "views": 0
   },
   {
    "id": "J_xFJdIvHJY",
    "title": "Learning the Letter S Is Actually Really Fun for Kids",
-   "views": 75000
+   "views": 0
   },
   {
    "id": "yE-pnH8VhzQ",
    "title": "Learning the Letter R Is Actually Really Fun for Kids",
-   "views": 52000
+   "views": 0
   },
   {
    "id": "95K1XHGKGSs",
    "title": "Learning the Letter Q Is Actually Really Fun for Kids",
-   "views": 42000
+   "views": 0
   },
   {
    "id": "7vkB4x5yINA",
    "title": "🌈 Learn Colors Song for Kids | Fun & Catchy Colors Rhyme 🎶✨",
-   "views": 22000
+   "views": 0
   },
   {
    "id": "_iiJCFN8Bq4",
    "title": "🎶 Fun Phonics Song | Letter P | Learn Words with Music! 🦜🍕🎃",
-   "views": 34000
+   "views": 0
   },
   {
    "id": "LgkHiNg6l8M",
    "title": "🎶 Fun Days of the Week Song for Kids | Learn & Sing Along! 🌈📅",
-   "views": 19000
+   "views": 0
   },
   {
    "id": "otH_CXfqLTc",
    "title": "Sing Along! 🎤 Learn Animal Sounds – Baa, Ribbit, Tweet, Quack & More!",
-   "views": 17000
+   "views": 0
   },
   {
    "id": "9SomNrzOJaU",
    "title": "Guessing Animal Sounds Is Really Fun For Kids",
-   "views": 17000
+   "views": 0
   },
   {
    "id": "Dg6AehGhfOk",
    "title": "ABC Song for Kids 🎵 | Fun Alphabet Phonics Song | Learn A to Z with Music!",
-   "views": 18000
+   "views": 0
   },
   {
    "id": "vvenfBwtBb8",
    "title": "Fast Learning the Alphabet A to Z with Fun Phonics Song for Kids! 🎵",
-   "views": 17000
+   "views": 0
   },
   {
    "id": "7RG0PQ7pAUY",
    "title": "V to Z Phonics Song | A Fun Learning Adventure! 🎵✨ #shorts  #kidslearning #preschoolsongs",
-   "views": 20000
+   "views": 0
   },
   {
    "id": "9cssDkLWYR8",
    "title": "Q to U Phonics Song | Interactive ABC Learning! 🎶✨ #shorts",
-   "views": 19000
+   "views": 0
   },
   {
    "id": "AWnqTzg886g",
    "title": "L to P Phonics Song | Learn & Sing Along! 🎤✨ #shorts",
-   "views": 29000
+   "views": 0
   },
   {
    "id": "7w-O9_QyFdk",
    "title": "G to K Phonics Song for Kids | Fun ABC Learning 🎵✨ #shorts",
-   "views": 16000
+   "views": 0
   },
   {
    "id": "pq7b2-sY2m8",
    "title": "A to F Phonics Song | Fun Alphabet Learning for Kids 🎶✨ #shorts",
-   "views": 18000
+   "views": 0
   },
   {
    "id": "0DhusS1_5rU",
    "title": "Learning the Letter O Is Actually Really Fun for Kids",
-   "views": 37000
+   "views": 0
   },
   {
    "id": "aS-nnNgJAqU",
    "title": "Learning the Letter N Is Actually Really Fun for Kids",
-   "views": 41000
+   "views": 0
   },
   {
    "id": "80cn4RW30js",
    "title": "🚀 Learning the Letter M | Fun ABC Phonics Song for Kids | Preschool & Kindergarten Education",
-   "views": 2700000
+   "views": 0
   },
   {
    "id": "wGIcHUyRr7w",
    "title": "MASTER The Letter L With EASY Words Like LION!",
-   "views": 1000000
+   "views": 0
   },
   {
    "id": "nmh747UFQF8",
    "title": "Learn Alphabet FAST with KITE and KOALA Tricks!",
-   "views": 87000
+   "views": 0
   },
   {
    "id": "Q_FJsoj4Twk",
    "title": "Learning the Letter J is FUN with Jellyfish and Jumping",
-   "views": 24000
+   "views": 0
   },
   {
    "id": "7AhIp1FBj5w",
    "title": "Learning the Letter I Is Actually Really Fun for Kids",
-   "views": 787000
+   "views": 0
   },
   {
    "id": "xwMMBgXmkh4",
    "title": "H Phonics Song 🎩🐎 | ABC Learning for Kids | Fun Alphabet Song",
-   "views": 28000
+   "views": 0
   },
   {
    "id": "xfnZbfCjTh4",
    "title": "The ABC Phonics Song: A Fun Way to Learn!",
-   "views": 23000
+   "views": 0
   },
   {
    "id": "G8S4s-P_LLc",
    "title": "Learn the Alphabet with a Phonics Song!",
-   "views": 28000
+   "views": 0
   },
   {
    "id": "hZrSyWUz8SE",
    "title": "The ABC Song That Will Actually Teach You To Read",
-   "views": 22000
+   "views": 0
   },
   {
    "id": "cPSn21UJIsw",
    "title": "Learning Shapes with Fun & Cute Animation!",
-   "views": 21000
+   "views": 0
   },
   {
    "id": "wqaEwA3pkQM",
    "title": "Shapes Song | Learn about Shapes | Educational Songs for Children",
-   "views": 12000
+   "views": 0
   },
   {
    "id": "0sDtUYvuNzk",
    "title": "Sing Along with the ABCs!",
-   "views": 18000
+   "views": 0
   },
   {
    "id": "wlR67i4Q22g",
    "title": "Learn Shapes with Funny Cartoon Characters | Shapes Song for Kids",
-   "views": 14000
+   "views": 0
   },
   {
    "id": "uj3rU7Wa6Eg",
    "title": "The ABCs of Fun: A Learning Adventure!",
-   "views": 36000
+   "views": 0
   },
   {
    "id": "tY7xo0663As",
    "title": "Counting 1-10: The FUN Way!",
-   "views": 10000
+   "views": 0
   },
   {
    "id": "bzNyj82JtLI",
    "title": "Caterpillar's Journey to a Butterfly! 🦋 Learn with Fun | Story for Kids #shorts  #kidstory",
-   "views": 9600
+   "views": 0
   },
   {
    "id": "htfAJmsxq-A",
    "title": "Alice's Adventures in Wonderland 🐇 | Magical Story for Kids | Learning with Fun #kidstory #shorts",
-   "views": 8700
+   "views": 0
   },
   {
    "id": "FGbIlBPTVMQ",
    "title": "Baa Baa Black Sheep 🐑 | A Magical Conversation with a Boy 🎶 #shorts #kidssongs #babablacksheep",
-   "views": 9200
+   "views": 0
   },
   {
    "id": "4OjtIY7xBrU",
    "title": "Sing Along with Baby Shark & Rainbow Shark 🌈🦈 | Family Fun #shorts",
-   "views": 10000
+   "views": 0
   },
   {
    "id": "10OuhGtyBIA",
    "title": "Grandpa Shark – The Wisest Shark!",
-   "views": 9800
+   "views": 0
   },
   {
    "id": "qOmoP3cdGSI",
    "title": "Fun with Triangle Shapes for Kids!",
-   "views": 11000
+   "views": 0
   },
   {
    "id": "c3uf83VAPMM",
    "title": "Learn the Square Shape with Fun Examples! 🟦 Easy for Kids | #shorts  #funlearning",
-   "views": 15000
+   "views": 0
   },
   {
    "id": "XXhjTiJkXr8",
    "title": "Fun With Colors! Learn the Color Red for Kids",
-   "views": 17000
+   "views": 0
   }
  ]
 };
