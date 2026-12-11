@@ -1,11 +1,11 @@
 window.LWF_DATA = {
- "updated": "2026-12-10T23:24:01.696Z",
+ "updated": "2026-12-11T15:39:14.471Z",
  "videos": [
   {
    "id": "APE72qpazII",
    "title": "January to December for Toddlers | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:35",
-   "views": 1,
+   "views": 2,
    "published": "2026-12-09T11:30:06.934Z"
   },
   {
@@ -104,7 +104,7 @@ window.LWF_DATA = {
    "title": "Easy Number Trick for Kids 🔢 Learn Fast!",
    "duration": "0:40",
    "views": 18,
-   "published": "2026-08-19T23:29:51.042Z"
+   "published": "2026-08-13T15:39:14.471Z"
   },
   {
    "id": "HGieU1hCdwo",
@@ -348,7 +348,7 @@ window.LWF_DATA = {
    "id": "XUBXskjDM5Y",
    "title": "Learn Number 5 for Kids 😲 | Counting & Writing Number 5 | Fun Learning Video 🎶",
    "duration": "0:32",
-   "views": 25,
+   "views": 26,
    "published": "2026-04-27T12:40:44.355Z"
   },
   {
@@ -447,7 +447,7 @@ window.LWF_DATA = {
    "title": "Learn Table of 2 in 2 Minutes 😲 | 2 Times Table for Kids | Fun & Easy Trick 🔥",
    "duration": "0:32",
    "views": 42,
-   "published": "2026-04-22T02:10:11.899Z"
+   "published": "2026-04-15T15:39:14.471Z"
   },
   {
    "id": "9A2ipk1dd_E",
@@ -922,7 +922,7 @@ window.LWF_DATA = {
    "id": "BRnfmslopxE",
    "title": "Fun with Shapes! Learning Shapes for Kids",
    "duration": "1:30",
-   "views": 427,
+   "views": 429,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
