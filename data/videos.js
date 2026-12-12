@@ -1,5 +1,5 @@
 window.LWF_DATA = {
- "updated": "2026-12-11T15:39:14.471Z",
+ "updated": "2026-12-12T09:52:29.303Z",
  "videos": [
   {
    "id": "APE72qpazII",
@@ -68,7 +68,7 @@ window.LWF_DATA = {
    "id": "D7bjvibGS5Q",
    "title": "Alphabet Learning with Quiz | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:51",
-   "views": 78,
+   "views": 79,
    "published": "2026-11-17T14:49:42.867Z"
   },
   {
@@ -348,7 +348,7 @@ window.LWF_DATA = {
    "id": "XUBXskjDM5Y",
    "title": "Learn Number 5 for Kids 😲 | Counting & Writing Number 5 | Fun Learning Video 🎶",
    "duration": "0:32",
-   "views": 26,
+   "views": 28,
    "published": "2026-04-27T12:40:44.355Z"
   },
   {
