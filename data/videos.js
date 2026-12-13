@@ -1,11 +1,11 @@
 window.LWF_DATA = {
- "updated": "2026-12-13T04:49:55.735Z",
+ "updated": "2026-12-13T22:08:09.383Z",
  "videos": [
   {
    "id": "JHIt1w6lHic",
    "title": "Alphabet Learning with Quiz | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:54",
-   "views": 0,
+   "views": 1,
    "published": "2026-12-12T11:49:55.735Z"
   },
   {
@@ -145,7 +145,7 @@ window.LWF_DATA = {
    "id": "VjR_StfsbgM",
    "title": "Table of 7 FAST 😲 | Learn 7 Times Table Easy for Kids 🔥 (Step-by-Step)",
    "duration": "0:43",
-   "views": 11,
+   "views": 12,
    "published": "2026-07-25T12:36:38.677Z"
   },
   {
@@ -223,7 +223,7 @@ window.LWF_DATA = {
    "title": "Learn Table of 4 Easily 😲 | 4 Times Table for Kids | Fun & Simple Multiplication 🎶",
    "duration": "0:48",
    "views": 19,
-   "published": "2026-05-21T23:29:51.042Z"
+   "published": "2026-05-17T22:08:09.383Z"
   },
   {
    "id": "jnqbyPWOGzE",
@@ -426,14 +426,14 @@ window.LWF_DATA = {
    "title": "Learn A to Z in 1 Minute 😲 | ABCD Easy Trick for Kids 🔥 | Alphabet Fun Learning",
    "duration": "1:27",
    "views": 55,
-   "published": "2026-04-22T02:10:11.899Z"
+   "published": "2026-04-17T22:08:09.383Z"
   },
   {
    "id": "dB02wtWO7Ys",
    "title": "Table of 2 for Kids 🔥 | Learn 2 Times Table Fast & Easy | 2 Min Challenge 😲",
    "duration": "0:30",
    "views": 17,
-   "published": "2026-04-22T02:10:11.899Z"
+   "published": "2026-04-17T22:08:09.383Z"
   },
   {
    "id": "yxBlhEODLYs",
@@ -537,7 +537,7 @@ window.LWF_DATA = {
    "id": "DQC_Ymtt51E",
    "title": "Counting 1 to 10 for Kids 🔢 | Learn Numbers Fast (Repeat 3 Times) | Learning with Fun 🌈✨",
    "duration": "1:55",
-   "views": 119,
+   "views": 120,
    "published": "2026-02-05T03:24:07.861Z"
   },
   {
@@ -572,7 +572,7 @@ window.LWF_DATA = {
    "id": "nMNoMeLxDD4",
    "title": "ABC Phonics for Kids | Learn English Alphabet A–Z | Colorful Pictures",
    "duration": "3:04",
-   "views": 258,
+   "views": 259,
    "published": "2026-01-07T08:05:36.679Z"
   },
   {
