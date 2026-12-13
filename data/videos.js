@@ -1,6 +1,13 @@
 window.LWF_DATA = {
- "updated": "2026-12-12T09:52:29.303Z",
+ "updated": "2026-12-13T04:49:55.735Z",
  "videos": [
+  {
+   "id": "JHIt1w6lHic",
+   "title": "Alphabet Learning with Quiz | Learning Video for Toddlers & Kids | 16 Minutes",
+   "duration": "15:54",
+   "views": 0,
+   "published": "2026-12-12T11:49:55.735Z"
+  },
   {
    "id": "APE72qpazII",
    "title": "January to December for Toddlers | Learning Video for Toddlers & Kids | 16 Minutes",
@@ -433,14 +440,14 @@ window.LWF_DATA = {
    "title": "Learn Table of 2 Easily | 2 Times Table for Kids | Fun Multiplication 🎶",
    "duration": "0:36",
    "views": 22,
-   "published": "2026-04-22T02:10:11.899Z"
+   "published": "2026-04-17T04:49:55.735Z"
   },
   {
    "id": "KIhDERnm4ns",
    "title": "Days of the Week Easy Trick 😲 | Sunday to Saturday for Kids 🔥 | Learn Fast!",
    "duration": "0:24",
    "views": 34,
-   "published": "2026-04-22T02:10:11.899Z"
+   "published": "2026-04-17T04:49:55.735Z"
   },
   {
    "id": "KYs5aXPTjt4",
