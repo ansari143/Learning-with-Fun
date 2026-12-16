@@ -1,32 +1,32 @@
 window.LWF_DATA = {
- "updated": "2026-12-14T14:48:06.668Z",
+ "updated": "2026-12-16T08:46:32.698Z",
  "videos": [
   {
    "id": "r81IHlW5r0I",
    "title": "Learn to Count with Fun Objects | Learning Video for Toddlers & Kids | 15 Minutes",
    "duration": "15:16",
-   "views": 0,
+   "views": 3,
    "published": "2026-12-14T11:48:06.668Z"
   },
   {
    "id": "JHIt1w6lHic",
    "title": "Alphabet Learning with Quiz | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:54",
-   "views": 6,
+   "views": 1,
    "published": "2026-12-12T11:49:55.735Z"
   },
   {
    "id": "APE72qpazII",
    "title": "January to December for Toddlers | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:35",
-   "views": 3,
+   "views": 2,
    "published": "2026-12-09T11:30:06.934Z"
   },
   {
    "id": "-TtaGLFn9M8",
    "title": "Fruits for Kids | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "16:22",
-   "views": 16,
+   "views": 17,
    "published": "2026-12-07T11:54:06.934Z"
   },
   {
@@ -82,7 +82,7 @@ window.LWF_DATA = {
    "id": "D7bjvibGS5Q",
    "title": "Alphabet Learning with Quiz | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:51",
-   "views": 79,
+   "views": 80,
    "published": "2026-11-17T14:49:42.867Z"
   },
   {
@@ -104,7 +104,7 @@ window.LWF_DATA = {
    "title": "Learn Shapes with Fun! #shorts",
    "duration": "0:32",
    "views": 33,
-   "published": "2026-08-19T23:29:51.042Z"
+   "published": "2026-08-18T08:46:32.698Z"
   },
   {
    "id": "IQIs7sZrOwQ",
@@ -138,7 +138,7 @@ window.LWF_DATA = {
    "id": "vqB0F3MJWmA",
    "title": "Learn Table of 4 FAST 😲 | 4 Times Table Easy Trick for Kids 🔥 (New Method)",
    "duration": "0:37",
-   "views": 19,
+   "views": 20,
    "published": "2026-07-27T12:40:10.669Z"
   },
   {
@@ -216,7 +216,7 @@ window.LWF_DATA = {
    "title": "Learn 1 to 10 Counting FAST 😲 | Numbers for Kids in 30 Seconds 🔥 | Fun Learning",
    "duration": "0:40",
    "views": 10,
-   "published": "2026-05-21T23:29:51.042Z"
+   "published": "2026-05-20T08:46:32.698Z"
   },
   {
    "id": "RwUGmNGgTi0",
@@ -243,7 +243,7 @@ window.LWF_DATA = {
    "id": "HnQKSf3RNBY",
    "title": "Learn A to Z in 1 Minute 😲 | ABCD Easy Trick for Kids 🔥 | Alphabet Fun Learning",
    "duration": "1:27",
-   "views": 28,
+   "views": 29,
    "published": "2026-05-14T23:24:01.696Z"
   },
   {
@@ -419,7 +419,7 @@ window.LWF_DATA = {
    "title": "Table of 2 in 2 Minutes 😲 | Learn 2 Times Table Fast & Easy 🔥 | Kids Learning Video",
    "duration": "1:18",
    "views": 21,
-   "published": "2026-04-22T02:10:11.899Z"
+   "published": "2026-04-20T08:46:32.698Z"
   },
   {
    "id": "LssX_lLhcSU",
@@ -530,7 +530,7 @@ window.LWF_DATA = {
    "id": "oEPDH1pN-gc",
    "title": "Table of 2 for Kids | 2 Times Table Phonics Song | Learning With Fun kid",
    "duration": "1:10",
-   "views": 172,
+   "views": 174,
    "published": "2026-02-12T11:54:06.934Z"
   },
   {
