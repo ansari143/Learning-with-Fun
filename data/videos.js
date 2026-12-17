@@ -1,5 +1,5 @@
 window.LWF_DATA = {
- "updated": "2026-12-16T21:20:38.661Z",
+ "updated": "2026-12-17T06:27:42.468Z",
  "videos": [
   {
    "id": "r81IHlW5r0I",
@@ -82,7 +82,7 @@ window.LWF_DATA = {
    "id": "D7bjvibGS5Q",
    "title": "Alphabet Learning with Quiz | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:51",
-   "views": 80,
+   "views": 81,
    "published": "2026-11-17T14:49:42.867Z"
   },
   {
@@ -362,7 +362,7 @@ window.LWF_DATA = {
    "id": "XUBXskjDM5Y",
    "title": "Learn Number 5 for Kids 😲 | Counting & Writing Number 5 | Fun Learning Video 🎶",
    "duration": "0:32",
-   "views": 28,
+   "views": 29,
    "published": "2026-04-27T12:40:44.355Z"
   },
   {
@@ -551,7 +551,7 @@ window.LWF_DATA = {
    "id": "p1CC1QosPoM",
    "title": "Learn A to Z Phonics Song with Examples | A for Apple 🍏 B for Ball ⚽ Z for Zebra 🦓",
    "duration": "3:08",
-   "views": 233,
+   "views": 234,
    "published": "2026-01-12T18:57:59.967Z"
   },
   {
