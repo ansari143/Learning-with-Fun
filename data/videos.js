@@ -1,5 +1,5 @@
 window.LWF_DATA = {
- "updated": "2026-12-18T05:48:34.959Z",
+ "updated": "2026-12-18T13:14:37.775Z",
  "videos": [
   {
    "id": "r81IHlW5r0I",
@@ -19,7 +19,7 @@ window.LWF_DATA = {
    "id": "APE72qpazII",
    "title": "January to December for Toddlers | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:35",
-   "views": 2,
+   "views": 3,
    "published": "2026-12-09T11:30:06.934Z"
   },
   {
@@ -195,7 +195,7 @@ window.LWF_DATA = {
    "title": "Learn A to Z in Sequence 😲 | ABCD Fast Learning for Kids 🔥 | Easy Alphabet Song",
    "duration": "1:45",
    "views": 38,
-   "published": "2026-05-22T20:50:53.442Z"
+   "published": "2026-05-22T13:14:37.775Z"
   },
   {
    "id": "64lXRPNRFFs",
@@ -398,7 +398,7 @@ window.LWF_DATA = {
    "title": "Learn Table of 5 Easily 😲 | 5 Times Table for Kids | Fun & Simple Multiplication 🎶",
    "duration": "0:39",
    "views": 13,
-   "published": "2026-04-22T20:50:53.442Z"
+   "published": "2026-04-22T13:14:37.775Z"
   },
   {
    "id": "9ir8tv5m6FI",
