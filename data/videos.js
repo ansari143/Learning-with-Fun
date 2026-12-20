@@ -1,11 +1,11 @@
 window.LWF_DATA = {
- "updated": "2026-12-20T12:46:58.188Z",
+ "updated": "2026-12-20T21:52:24.881Z",
  "videos": [
   {
    "id": "r81IHlW5r0I",
    "title": "Learn to Count with Fun Objects | Learning Video for Toddlers & Kids | 15 Minutes",
    "duration": "15:16",
-   "views": 7,
+   "views": 18,
    "published": "2026-12-14T11:48:06.668Z"
   },
   {
@@ -19,7 +19,7 @@ window.LWF_DATA = {
    "id": "APE72qpazII",
    "title": "January to December for Toddlers | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:35",
-   "views": 3,
+   "views": 4,
    "published": "2026-12-09T11:30:06.934Z"
   },
   {
@@ -551,7 +551,7 @@ window.LWF_DATA = {
    "id": "p1CC1QosPoM",
    "title": "Learn A to Z Phonics Song with Examples | A for Apple 🍏 B for Ball ⚽ Z for Zebra 🦓",
    "duration": "3:08",
-   "views": 235,
+   "views": 234,
    "published": "2026-01-12T18:57:59.967Z"
   },
   {
