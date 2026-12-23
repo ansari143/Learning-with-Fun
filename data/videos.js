@@ -1,5 +1,5 @@
 window.LWF_DATA = {
- "updated": "2026-12-23T06:26:58.937Z",
+ "updated": "2026-12-23T14:14:32.489Z",
  "videos": [
   {
    "id": "r81IHlW5r0I",
@@ -146,7 +146,7 @@ window.LWF_DATA = {
    "title": "Learn Table of 2 FAST 😲 | 2 Times Table Easy Trick for Kids 🔥 (New Method)",
    "duration": "0:38",
    "views": 20,
-   "published": "2026-07-26T18:36:58.393Z"
+   "published": "2026-07-26T14:14:32.489Z"
   },
   {
    "id": "VjR_StfsbgM",
@@ -453,7 +453,7 @@ window.LWF_DATA = {
    "id": "KIhDERnm4ns",
    "title": "Days of the Week Easy Trick 😲 | Sunday to Saturday for Kids 🔥 | Learn Fast!",
    "duration": "0:24",
-   "views": 34,
+   "views": 35,
    "published": "2026-04-17T04:49:55.735Z"
   },
   {
@@ -656,7 +656,7 @@ window.LWF_DATA = {
    "id": "cJqUdCMH0y4",
    "title": "ABC Phonics Song for Kids | A to Z Alphabet Learning with Sounds & Words | Fun Preschool Education",
    "duration": "47:15",
-   "views": 468,
+   "views": 470,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
