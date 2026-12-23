@@ -1,11 +1,11 @@
 window.LWF_DATA = {
- "updated": "2026-12-22T23:28:49.702Z",
+ "updated": "2026-12-23T06:26:58.937Z",
  "videos": [
   {
    "id": "r81IHlW5r0I",
    "title": "Learn to Count with Fun Objects | Learning Video for Toddlers & Kids | 15 Minutes",
    "duration": "15:16",
-   "views": 12,
+   "views": 16,
    "published": "2026-12-14T11:48:06.668Z"
   },
   {
@@ -642,7 +642,7 @@ window.LWF_DATA = {
    "id": "YPNjuel0Zlc",
    "title": "ABC Phonics A to Z ✏️ | 3 Examples Each Letter | Toddler & ELS Learning",
    "duration": "5:18",
-   "views": 984,
+   "views": 985,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
@@ -670,7 +670,7 @@ window.LWF_DATA = {
    "id": "CkTkAPNkVdQ",
    "title": "A to Z Countries ABC Phonics Song for Toddlers & Kids 🌎",
    "duration": "1:09",
-   "views": 905,
+   "views": 908,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
@@ -684,7 +684,7 @@ window.LWF_DATA = {
    "id": "JNjVufkl-0k",
    "title": "A to Z Phonics Song 🎵 Fun ABC Rhymes for Toddlers & Kids",
    "duration": "9:45",
-   "views": 758,
+   "views": 760,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
@@ -803,7 +803,7 @@ window.LWF_DATA = {
    "id": "QstkmPmqLXg",
    "title": "Alphabet Song | Learn Letters with Fun & Music | Kids Phonics & ABC Learning",
    "duration": "2:28",
-   "views": 961,
+   "views": 962,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
