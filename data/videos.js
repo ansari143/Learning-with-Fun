@@ -1,11 +1,11 @@
 window.LWF_DATA = {
- "updated": "2026-12-24T06:37:24.356Z",
+ "updated": "2026-12-24T19:09:10.532Z",
  "videos": [
   {
    "id": "r81IHlW5r0I",
    "title": "Learn to Count with Fun Objects | Learning Video for Toddlers & Kids | 15 Minutes",
    "duration": "15:16",
-   "views": 12,
+   "views": 10,
    "published": "2026-12-14T11:48:06.668Z"
   },
   {
@@ -40,7 +40,7 @@ window.LWF_DATA = {
    "id": "NLhxo-tHNCs",
    "title": "Colors with Toys & Animals | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:53",
-   "views": 1,
+   "views": 2,
    "published": "2026-12-02T11:54:06.934Z"
   },
   {
@@ -145,7 +145,7 @@ window.LWF_DATA = {
    "id": "9lhdEtQTJSw",
    "title": "Learn Table of 2 FAST 😲 | 2 Times Table Easy Trick for Kids 🔥 (New Method)",
    "duration": "0:38",
-   "views": 20,
+   "views": 21,
    "published": "2026-07-26T14:14:32.489Z"
   },
   {
@@ -670,7 +670,7 @@ window.LWF_DATA = {
    "id": "CkTkAPNkVdQ",
    "title": "A to Z Countries ABC Phonics Song for Toddlers & Kids 🌎",
    "duration": "1:09",
-   "views": 906,
+   "views": 905,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
@@ -684,7 +684,7 @@ window.LWF_DATA = {
    "id": "JNjVufkl-0k",
    "title": "A to Z Phonics Song 🎵 Fun ABC Rhymes for Toddlers & Kids",
    "duration": "9:45",
-   "views": 758,
+   "views": 759,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
