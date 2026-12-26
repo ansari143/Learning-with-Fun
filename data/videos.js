@@ -1,18 +1,18 @@
 window.LWF_DATA = {
- "updated": "2026-12-25T18:56:15.990Z",
+ "updated": "2026-12-26T06:31:43.026Z",
  "videos": [
   {
    "id": "r81IHlW5r0I",
    "title": "Learn to Count with Fun Objects | Learning Video for Toddlers & Kids | 15 Minutes",
    "duration": "15:16",
-   "views": 10,
+   "views": 11,
    "published": "2026-12-14T11:48:06.668Z"
   },
   {
    "id": "JHIt1w6lHic",
    "title": "Alphabet Learning with Quiz | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:54",
-   "views": 3,
+   "views": 6,
    "published": "2026-12-12T11:49:55.735Z"
   },
   {
@@ -82,7 +82,7 @@ window.LWF_DATA = {
    "id": "D7bjvibGS5Q",
    "title": "Alphabet Learning with Quiz | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:51",
-   "views": 81,
+   "views": 82,
    "published": "2026-11-17T14:49:42.867Z"
   },
   {
@@ -670,7 +670,7 @@ window.LWF_DATA = {
    "id": "CkTkAPNkVdQ",
    "title": "A to Z Countries ABC Phonics Song for Toddlers & Kids 🌎",
    "duration": "1:09",
-   "views": 909,
+   "views": 912,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
