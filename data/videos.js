@@ -1,5 +1,5 @@
 window.LWF_DATA = {
- "updated": "2026-12-27T06:22:26.499Z",
+ "updated": "2026-12-27T13:51:31.598Z",
  "videos": [
   {
    "id": "r81IHlW5r0I",
@@ -649,14 +649,14 @@ window.LWF_DATA = {
    "id": "9kCn47h_V9Q",
    "title": "ABC Phonics Song for Kids | A to Z Alphabet Learning with Fun Rhymes & Sounds",
    "duration": "5:04",
-   "views": 504,
+   "views": 505,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
    "id": "cJqUdCMH0y4",
    "title": "ABC Phonics Song for Kids | A to Z Alphabet Learning with Sounds & Words | Fun Preschool Education",
    "duration": "47:15",
-   "views": 470,
+   "views": 471,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
@@ -670,7 +670,7 @@ window.LWF_DATA = {
    "id": "CkTkAPNkVdQ",
    "title": "A to Z Countries ABC Phonics Song for Toddlers & Kids 🌎",
    "duration": "1:09",
-   "views": 912,
+   "views": 915,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
