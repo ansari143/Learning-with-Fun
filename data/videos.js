@@ -1,11 +1,11 @@
 window.LWF_DATA = {
- "updated": "2026-12-27T22:36:28.914Z",
+ "updated": "2026-12-28T07:16:46.139Z",
  "videos": [
   {
    "id": "r81IHlW5r0I",
    "title": "Learn to Count with Fun Objects | Learning Video for Toddlers & Kids | 15 Minutes",
    "duration": "15:16",
-   "views": 10,
+   "views": 13,
    "published": "2026-12-14T11:48:06.668Z"
   },
   {
@@ -19,14 +19,14 @@ window.LWF_DATA = {
    "id": "APE72qpazII",
    "title": "January to December for Toddlers | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:35",
-   "views": 3,
+   "views": 4,
    "published": "2026-12-09T11:30:06.934Z"
   },
   {
    "id": "-TtaGLFn9M8",
    "title": "Fruits for Kids | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "16:22",
-   "views": 17,
+   "views": 18,
    "published": "2026-12-07T11:54:06.934Z"
   },
   {
@@ -40,7 +40,7 @@ window.LWF_DATA = {
    "id": "NLhxo-tHNCs",
    "title": "Colors with Toys & Animals | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:53",
-   "views": 2,
+   "views": 3,
    "published": "2026-12-02T11:54:06.934Z"
   },
   {
@@ -61,7 +61,7 @@ window.LWF_DATA = {
    "id": "ZCr43ps4CJY",
    "title": "Circle, Square, Triangle & More | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "15:39",
-   "views": 3,
+   "views": 4,
    "published": "2026-11-25T21:07:44.956Z"
   },
   {
@@ -663,14 +663,14 @@ window.LWF_DATA = {
    "id": "0t0YsEfysxQ",
    "title": "ABC Phonics Song 🎵 | A to Z Learning for Toddlers & Preschool Kids",
    "duration": "1:38",
-   "views": 303,
+   "views": 305,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
    "id": "CkTkAPNkVdQ",
    "title": "A to Z Countries ABC Phonics Song for Toddlers & Kids 🌎",
    "duration": "1:09",
-   "views": 915,
+   "views": 917,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
