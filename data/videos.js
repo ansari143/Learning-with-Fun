@@ -1,11 +1,11 @@
 window.LWF_DATA = {
- "updated": "2026-12-30T07:04:53.251Z",
+ "updated": "2026-12-30T22:58:08.485Z",
  "videos": [
   {
    "id": "r81IHlW5r0I",
    "title": "Learn to Count with Fun Objects | Learning Video for Toddlers & Kids | 15 Minutes",
    "duration": "15:16",
-   "views": 16,
+   "views": 20,
    "published": "2026-12-14T11:48:06.668Z"
   },
   {
@@ -278,7 +278,7 @@ window.LWF_DATA = {
    "id": "DvISh4KzsYc",
    "title": "Table of 6 in 1 Minute 😲 | Learn 6 Times Table Fast & Easy 🔥 | Kids Learning",
    "duration": "0:31",
-   "views": 6,
+   "views": 7,
    "published": "2026-05-10T08:02:08.692Z"
   },
   {
@@ -587,7 +587,7 @@ window.LWF_DATA = {
    "title": "ABC Animals A to Z 🐶🦁 | Learn Alphabet with Animals | Learning with Fun",
    "duration": "1:56",
    "views": 37,
-   "published": "2026-01-04T12:41:17.529Z"
+   "published": "2025-12-30T22:58:08.485Z"
   },
   {
    "id": "PMsl7CDL-Io",
@@ -649,7 +649,7 @@ window.LWF_DATA = {
    "id": "9kCn47h_V9Q",
    "title": "ABC Phonics Song for Kids | A to Z Alphabet Learning with Fun Rhymes & Sounds",
    "duration": "5:04",
-   "views": 505,
+   "views": 511,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
