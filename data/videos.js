@@ -1,5 +1,5 @@
 window.LWF_DATA = {
- "updated": "2026-12-31T07:08:44.290Z",
+ "updated": "2026-12-31T20:07:43.871Z",
  "videos": [
   {
    "id": "r81IHlW5r0I",
@@ -26,7 +26,7 @@ window.LWF_DATA = {
    "id": "-TtaGLFn9M8",
    "title": "Fruits for Kids | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "16:22",
-   "views": 18,
+   "views": 19,
    "published": "2026-12-07T11:54:06.934Z"
   },
   {
@@ -131,7 +131,7 @@ window.LWF_DATA = {
    "id": "vzinkxWOV5g",
    "title": "Table of 4 Easy Trick 😲 | Learn 4 Times Table Fast for Kids 🔥 (Step-by-Step Method)",
    "duration": "1:03",
-   "views": 34,
+   "views": 35,
    "published": "2026-07-28T12:40:54.982Z"
   },
   {
@@ -572,7 +572,7 @@ window.LWF_DATA = {
    "id": "ERza69rtQYU",
    "title": "Counting Numbers 1 to 10 | Fun Learning Video for Kids 👶🔢",
    "duration": "0:58",
-   "views": 93,
+   "views": 94,
    "published": "2026-01-10T08:02:08.692Z"
   },
   {
