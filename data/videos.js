@@ -1,11 +1,11 @@
 window.LWF_DATA = {
- "updated": "2027-01-01T20:19:56.822Z",
+ "updated": "2027-01-02T06:58:28.966Z",
  "videos": [
   {
    "id": "r81IHlW5r0I",
    "title": "Learn to Count with Fun Objects | Learning Video for Toddlers & Kids | 15 Minutes",
    "duration": "15:16",
-   "views": 26,
+   "views": 27,
    "published": "2026-12-14T11:48:06.668Z"
   },
   {
@@ -26,7 +26,7 @@ window.LWF_DATA = {
    "id": "-TtaGLFn9M8",
    "title": "Fruits for Kids | Learning Video for Toddlers & Kids | 16 Minutes",
    "duration": "16:22",
-   "views": 19,
+   "views": 20,
    "published": "2026-12-07T11:54:06.934Z"
   },
   {
@@ -670,7 +670,7 @@ window.LWF_DATA = {
    "id": "CkTkAPNkVdQ",
    "title": "A to Z Countries ABC Phonics Song for Toddlers & Kids 🌎",
    "duration": "1:09",
-   "views": 917,
+   "views": 923,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
@@ -761,7 +761,7 @@ window.LWF_DATA = {
    "id": "5ITpFQOohp8",
    "title": "Learning the Letter U to Z Is Actually Really Fun for Kids 🎶🧠",
    "duration": "1:34",
-   "views": 639,
+   "views": 640,
    "published": "2025-11-18T02:10:11.899Z"
   },
   {
